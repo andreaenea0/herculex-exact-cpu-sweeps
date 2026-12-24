@@ -1,0 +1,40 @@
+{
+  "CPU_only": true,
+  "actual_baseline": "prior exact trace_batch_port composite, not pristine trace",
+  "commit": "c1fe85f73371fb6f9c4eab254bbe1e91dc6d7f5b",
+  "historical_environment": {
+    "CPU": "AMD EPYC 9V74",
+    "NumPy": "2.3.5",
+    "Python": "3.12.16",
+    "compiler": "GCC Debian 14.2.0-19",
+    "gcc_sha256": "a23ecab8ff08f09ad8c80602c2c5df7f49e09c25905cb8975902e101bf72635f",
+    "native_decode": "libblosc",
+    "scope": "observed same-host reconstruction; external environment unverified"
+  },
+  "license": "Upstream MIT, see LICENSE.upstream; original modifications MIT, see LICENSE",
+  "license_sha256": "01c8ef58c0facc83e9be3487fdf6a465c2b25981a487e87d69375fc5ec9e8399",
+  "repository": "https://github.com/adambetka2/herculex",
+  "source_manifest": {
+    "patches/early_branch.patch": "8228c098f565174560c442dd266b52b16539c4a86b40074fc70a3e78508332a7",
+    "patches/stitch_exact.patch": "a66851f517826737a92dc98d532421e0807a2e3967ef0b2cb1ef04deb3a5c828",
+    "src/base.h": "5e82becd13cd5ef268b385fc05a9e339cff92b22cc9e18191453865c81eb0077",
+    "src/unroll/early.c": "a2b096281f24556087c3da67611e6dc66b531d853b293f1364b5c16c896e8b06",
+    "src/unroll/fast.c": "b16d87bd72ba9d1d2f7070ea01a196746a179e7cc12a198096a180d5a0b3ac8e",
+    "src/unroll/layout.c": "51e3254fd5003b849eea291f0dca63131ee0dae2b934c9c2e9c2f453e11ebff2",
+    "src/unroll/ray_backend.h": "77bf0ce1367e4725836ebbf75c9446905412360e8fe15c9f762b0c742a89839a",
+    "src/unroll/ray_math.h": "7d10e97a714502a74cd4eef29ced373ccb7e94c603ff877712f7a32c4808d1d0",
+    "src/unroll/stitch.c": "c17513f7d5a2e599a544e6981f6fa03190cea37ac65e356d5a2e696a06c8bdd3",
+    "src/unroll/stitch_backend.h": "bfadb533a559b7d18a426a664db1fdaf600d557a569fb00f3352c21ab0f1615a",
+    "src/unroll/trace.c": "3ca0cffb5d5bcd8290d44eb51d77a31232a70ebe3c0c1c47d15e025be8e61b57",
+    "src/unroll/trace_backend.h": "43c4ee297315922cac404522643ab824eb9fbab99aaa668743ffe645978421ca",
+    "src/unroll/trace_batch_port.c": "a753de0f7bdef2c083d977a9cc052e255ce90289812900a49e4d1e5bde012229",
+    "src/unroll/trace_mutex.h": "40e3a17adb1202b2a0170b522c881fe361c9f7b61af9d191724633516c8d7309",
+    "src/unroll/trace_tiles.c": "b3354d0c07e52d03948b59c7a834cccc060a510c1394c1c03ca550cb44fa5e73",
+    "src/unroll/winding/level_device.h": "b3f4b0cdf5980f8e658a3aadc9c51f8fb24b66e0643269736cff775a275d5608",
+    "src/unroll/winding/level_solver.c": "c0115e08a6240dd20ff870e7a880ac1f1a8c5d91f7b4bac4c3c303b8c880d3df",
+    "src/unroll/winding/parallel_blocks.h": "c4719d9e94f3f88122dede088bc23925b8b2b37f447505c95fbf283618e20140",
+    "src/unroll/winding/scroll_axis.c": "c55a021e412988baf200a1a2585257910c6cb630c367d3e031382a48a94dbaa7",
+    "src/unroll/winding/sheet_flattening.c": "8cf2c32901e1778313c1f19ccba53b8998f7ccedd67609947768b788b2b061c7",
+    "src/unroll/winding/threads_cuda/parallel_blocks.h": "c4719d9e94f3f88122dede088bc23925b8b2b37f447505c95fbf283618e20140"
+  }
+}

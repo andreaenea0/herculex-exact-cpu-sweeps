@@ -1,0 +1,329 @@
+{
+  "baseline": "each of two source units: strongest exact previous late batch once per genuinely different early group, then same exact fast stitch and native stock layout for each corresponding config",
+  "binaries": {
+    "early": {
+      "path": "bin/early",
+      "sha256": "ecb39c78d962e764ccd48f83e98c5a7028f64aa4b92f20a7a321143d32e22881"
+    },
+    "late": {
+      "path": "bin/late",
+      "sha256": "281d33d245d1cdc2d74c5bab82232be7f071c8cb2c90a079cd4882c6807900c6"
+    },
+    "layout": {
+      "path": "bin/layout",
+      "sha256": "e722d83b89894197a87086144d9dd6cdfe9d8f4409b91a8838677d8245aae531"
+    },
+    "runner": {
+      "path": "bin/runner",
+      "sha256": "62d6301215d23bc0634f911aa7487e38ead7f408e10c9649f88a7c868890e887"
+    },
+    "stitch": {
+      "path": "bin/stitch",
+      "sha256": "9ca7417767f08ba484e03f51b43eb706c86bfaab5d1027cbae17c622e15e0670"
+    }
+  },
+  "candidate": "each of two source units: exact early/late nested batch once, then identical stitch/layout for each corresponding config",
+  "groups": [
+    {
+      "branches": [
+        {
+          "min_votes": 4
+        },
+        {
+          "min_votes": 6
+        }
+      ],
+      "bridge": 28,
+      "patch_r": 4,
+      "skip_cost": 0.35
+    },
+    {
+      "branches": [
+        {
+          "min_votes": 4
+        },
+        {
+          "min_votes": 6
+        }
+      ],
+      "bridge": 20,
+      "patch_r": 3,
+      "skip_cost": 0.2
+    },
+    {
+      "branches": [
+        {
+          "min_votes": 4
+        },
+        {
+          "min_votes": 6
+        }
+      ],
+      "bridge": 36,
+      "patch_r": 5,
+      "skip_cost": 0.5
+    }
+  ],
+  "layout_options": [
+    "--consensus-rounds",
+    "2",
+    "--consensus-min",
+    "2.5",
+    "--consensus-frac",
+    "0",
+    "--joint-radius",
+    "48",
+    "--joint-contacts",
+    "10",
+    "--pack-mm",
+    "60",
+    "--pack-tolerance",
+    "0.2"
+  ],
+  "repetitions": 2,
+  "roster": [
+    {
+      "axis": "assets/axis/d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7.json",
+      "axis_sha": "d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7",
+      "layout_axis": "assets/axis/946837c5a0a577487bf01f9559e2279e73a85fffcac7a67297b34e33d7d70954.json",
+      "layout_axis_sha": "946837c5a0a577487bf01f9559e2279e73a85fffcac7a67297b34e33d7d70954",
+      "minnodes": 100,
+      "native_origin_zyx": [
+        9216,
+        4608,
+        6528
+      ],
+      "sample": "PHerc0125",
+      "scan": "20250821151825",
+      "scope": "dev",
+      "site": "125",
+      "source": [
+        {
+          "bytes": 662657,
+          "file": "assets/source/b8a27d4265bb974ad1c013edd1ffc69671512596c85d8347c046ed15906da5bc.blosc",
+          "sha256": "b8a27d4265bb974ad1c013edd1ffc69671512596c85d8347c046ed15906da5bc",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/48/24/34"
+        }
+      ],
+      "tag": "125_z8736_w080",
+      "unit_receipts": [
+        {
+          "box_zyx": [
+            [
+              9216,
+              9344
+            ],
+            [
+              4608,
+              4800
+            ],
+            [
+              6528,
+              6720
+            ]
+          ],
+          "source_native_sha256": "b5ff54ab71b7036e92e19e54591c2335bc80e9bb3e3ff7a4e6fef69d72166de2",
+          "unit": 0
+        },
+        {
+          "box_zyx": [
+            [
+              9280,
+              9408
+            ],
+            [
+              4608,
+              4800
+            ],
+            [
+              6528,
+              6720
+            ]
+          ],
+          "source_native_sha256": "0a42e25f0a05da8a531090f78a71a64bcb07b9e4231e5124aa3f58d8bff693f9",
+          "unit": 1
+        }
+      ],
+      "voxel": "9.362",
+      "windows": [
+        [
+          0,
+          128
+        ],
+        [
+          64,
+          192
+        ]
+      ]
+    },
+    {
+      "axis": "assets/axis/7dc12c76983a5cdeb3dde0418bfcbfd8874855f6b7ff22123585df7e7737de0d.json",
+      "axis_sha": "7dc12c76983a5cdeb3dde0418bfcbfd8874855f6b7ff22123585df7e7737de0d",
+      "layout_axis": "assets/axis/77c96be179a36b04b803202b9f9a8f10620075ae5f88521fca8a42da8b89bbeb.json",
+      "layout_axis_sha": "77c96be179a36b04b803202b9f9a8f10620075ae5f88521fca8a42da8b89bbeb",
+      "minnodes": 400,
+      "native_origin_zyx": [
+        15552,
+        3072,
+        3264
+      ],
+      "sample": "PHerc0841",
+      "scan": "20250821151531",
+      "scope": "held",
+      "site": "841",
+      "source": [
+        {
+          "bytes": 447429,
+          "file": "assets/source/5765eb80ca0bc056f4da32ca2d00e2772509a7d2fdb1cc2caf04f74e5e6d2ba8.blosc",
+          "sha256": "5765eb80ca0bc056f4da32ca2d00e2772509a7d2fdb1cc2caf04f74e5e6d2ba8",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/81/16/17"
+        },
+        {
+          "bytes": 547622,
+          "file": "assets/source/ac9866af0498ba0b89ebd1ac8c6f34b526d0f2154c9aea7a771a0cd127941db9.blosc",
+          "sha256": "ac9866af0498ba0b89ebd1ac8c6f34b526d0f2154c9aea7a771a0cd127941db9",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/82/16/17"
+        }
+      ],
+      "tag": "841_b",
+      "unit_receipts": [
+        {
+          "box_zyx": [
+            [
+              15552,
+              15808
+            ],
+            [
+              3072,
+              3264
+            ],
+            [
+              3264,
+              3456
+            ]
+          ],
+          "source_native_sha256": "01a39062eb9a82bb9b683de1f00ec058f6f4200a826ecc98c8f8e98aeb4b950d",
+          "unit": 0
+        },
+        {
+          "box_zyx": [
+            [
+              15680,
+              15936
+            ],
+            [
+              3072,
+              3264
+            ],
+            [
+              3264,
+              3456
+            ]
+          ],
+          "source_native_sha256": "5c4bec698b75ebdf323ab2a621fe48d7f10d2420256494d1bd58d00ccc4ee5e5",
+          "unit": 1
+        }
+      ],
+      "voxel": "9.366",
+      "windows": [
+        [
+          0,
+          256
+        ],
+        [
+          128,
+          384
+        ]
+      ]
+    },
+    {
+      "axis": "assets/axis/d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7.json",
+      "axis_sha": "d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7",
+      "layout_axis": "assets/axis/946837c5a0a577487bf01f9559e2279e73a85fffcac7a67297b34e33d7d70954.json",
+      "layout_axis_sha": "946837c5a0a577487bf01f9559e2279e73a85fffcac7a67297b34e33d7d70954",
+      "minnodes": 100,
+      "native_origin_zyx": [
+        9792,
+        4032,
+        2112
+      ],
+      "sample": "PHerc0125",
+      "scan": "20250821151825",
+      "scope": "held",
+      "site": "125",
+      "source": [
+        {
+          "bytes": 327342,
+          "file": "assets/source/bd000445bdc1089c84e66d755be38258262c42870f9005a1c47e19e178a8976c.blosc",
+          "sha256": "bd000445bdc1089c84e66d755be38258262c42870f9005a1c47e19e178a8976c",
+          "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr/0/51/21/11"
+        }
+      ],
+      "tag": "125_z9344_w080",
+      "unit_receipts": [
+        {
+          "box_zyx": [
+            [
+              9792,
+              9920
+            ],
+            [
+              4032,
+              4224
+            ],
+            [
+              2112,
+              2304
+            ]
+          ],
+          "source_native_sha256": "bef401184fc1f8a5cf43d29d6d6fa2ad0b29649c2ba6a042a576ccc0c8a76b5d",
+          "unit": 0
+        },
+        {
+          "box_zyx": [
+            [
+              9856,
+              9984
+            ],
+            [
+              4032,
+              4224
+            ],
+            [
+              2112,
+              2304
+            ]
+          ],
+          "source_native_sha256": "28ae32ac4e16d29d4c33632ac79e1239b65405e388200d683ab3c4c198569848",
+          "unit": 1
+        }
+      ],
+      "voxel": "9.362",
+      "windows": [
+        [
+          0,
+          128
+        ],
+        [
+          64,
+          192
+        ]
+      ]
+    }
+  ],
+  "scope": "complete cached compressed M7 source decode, exact native unit graphs, all6 same-variant cross-unit stitches and native layouts. No ink/root/page reader, network or new source. Fixed configs no quality tuning.",
+  "stitch_bridge": 5,
+  "trace_options": [
+    "--no-device",
+    "--skip-emit",
+    "--tile-z",
+    "128",
+    "--tile-yx",
+    "160",
+    "--stride",
+    "8",
+    "--draw-jobs",
+    "1",
+    "--timings"
+  ]
+}

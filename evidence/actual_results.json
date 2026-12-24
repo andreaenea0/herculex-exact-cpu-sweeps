@@ -1,0 +1,309 @@
+{
+  "fresh_same_host_exact_replay": {
+    "CPU_totals_s": {
+      "early": 36.01364999999999,
+      "late": 64.77882299999997
+    },
+    "aggregate_SHA": "3190b9f03e662f0de019f26b3cb2dbe27251d9eb48ad8d0172330babf6187617",
+    "independent_output_audit": {
+      "actual_output_occurrences": 11208,
+      "child_jobs": 192,
+      "graphs": 144,
+      "layouts": 72,
+      "max_child_RSS_KiB": 100272,
+      "max_sampled_tree_PSS_KiB": 152745,
+      "min_available_memory_KiB": 2164420,
+      "min_disk_bytes": 367464448,
+      "unique_payloads": 2041,
+      "workflows": 12
+    },
+    "panels": [
+      {
+        "CPU_s": {
+          "early": 8.134608999999998,
+          "late": 17.009008
+        },
+        "PSS_KiB": {
+          "early": 127013,
+          "late": 127700
+        },
+        "exact_historical_output_parity": true,
+        "historical_logical_files_per_run": 873,
+        "panel": "125_z8736_w080",
+        "runs": 4,
+        "wall_s": {
+          "early": 8.077944238990312,
+          "late": 16.39693165499193
+        }
+      },
+      {
+        "CPU_s": {
+          "early": 19.214295,
+          "late": 31.183279999999975
+        },
+        "PSS_KiB": {
+          "early": 152053,
+          "late": 152745
+        },
+        "exact_historical_output_parity": true,
+        "historical_logical_files_per_run": 635,
+        "panel": "841_b",
+        "runs": 4,
+        "wall_s": {
+          "early": 17.468788578000385,
+          "late": 28.91034577699611
+        }
+      },
+      {
+        "CPU_s": {
+          "early": 8.664745999999994,
+          "late": 16.586534999999998
+        },
+        "PSS_KiB": {
+          "early": 145444,
+          "late": 146692
+        },
+        "exact_historical_output_parity": true,
+        "historical_logical_files_per_run": 1300,
+        "panel": "125_z9344_w080",
+        "runs": 4,
+        "wall_s": {
+          "early": 8.583341716002906,
+          "late": 16.052775114003452
+        }
+      }
+    ],
+    "payload_SHA": {
+      "125_z8736_w080": "1a19f614813a4d7ddf749c0dd7c4fde873d255e0f2c80c563b07bfb88b28e00a",
+      "125_z9344_w080": "4deed94debc609e6565f639d5d28ead5e067f5c86a8a9e92b75997fae2eb3177",
+      "841_b": "da40c4f24e69a9add11a61708fa77c3e358866a9347fd13ee7ef71b980959f6f"
+    },
+    "receipt_SHA": "d4738992387d67f3df13af21f1712fd6d9c19dbf072e20137a2df82a91fe4b3b",
+    "summary_SHA": "482b3567f432bf95b4e066d8e6e830af42403bfa5be4e26760424fcd602848c6",
+    "wall_totals_s": {
+      "early": 34.1300745329936,
+      "late": 61.36005254599149
+    }
+  },
+  "fresh_same_host_source_rebuild": {
+    "all_five_exact_binary_SHA": {
+      "early": "ecb39c78d962e764ccd48f83e98c5a7028f64aa4b92f20a7a321143d32e22881",
+      "late": "281d33d245d1cdc2d74c5bab82232be7f071c8cb2c90a079cd4882c6807900c6",
+      "layout": "e722d83b89894197a87086144d9dd6cdfe9d8f4409b91a8838677d8245aae531",
+      "runner": "62d6301215d23bc0634f911aa7487e38ead7f408e10c9649f88a7c868890e887",
+      "stitch": "9ca7417767f08ba484e03f51b43eb706c86bfaab5d1027cbae17c622e15e0670"
+    },
+    "archive_SHA": "b8eb34ab72bc4d54f2f25555b6ab7d7524464229bc9fc038777fcfec3e661e5b",
+    "compiler": "GCC Debian 14.2.0-19",
+    "external_host": false,
+    "local_build_receipt_SHA": "cb2b5018ba8ed457bf1b89cab1fedc015ac523fb190a4f9ab21ee565197b17f7"
+  },
+  "limitations": [
+    "no external cold build/replay",
+    "no independent human adoption",
+    "no single-config speed claim",
+    "no area/ink/reader superiority",
+    "no claim to winning or award qualification",
+    "three same-host experiments, not external reproduction",
+    "historical reference assets not included, obtain under applicable terms"
+  ],
+  "original": {
+    "aggregate_SHA": "95f6a0799dd71abcfdf9439b02e1910dc1a810fdfe082d0074f3902b92a51f39",
+    "frozen_SHA": "790e012bd00d1a2b9b7adecca6a3bc176e087044aa88c333b61526b45d0fa544",
+    "panels": [
+      {
+        "CPU_s": {
+          "early": 7.528411999999998,
+          "late": 14.427232999999998
+        },
+        "scope": "dev",
+        "tag": "125_z8736_w080",
+        "wall_s": {
+          "early": 7.334725331995287,
+          "late": 13.970338633997017
+        }
+      },
+      {
+        "CPU_s": {
+          "early": 18.694672000000004,
+          "late": 34.38339499999999
+        },
+        "scope": "held",
+        "tag": "841_b",
+        "wall_s": {
+          "early": 16.731837968996842,
+          "late": 31.092851391003933
+        }
+      },
+      {
+        "CPU_s": {
+          "early": 7.589455000000015,
+          "late": 17.38229899999999
+        },
+        "scope": "held",
+        "tag": "125_z9344_w080",
+        "wall_s": {
+          "early": 7.560001095000189,
+          "late": 16.393928653997136
+        }
+      }
+    ],
+    "proof_SHA": "a62e5305e55ed0f2ee7e477c5068471d30774ab62df94984cc7698638f1be7f3",
+    "summary_SHA": "b9cfdc3710f7df0d508a8bb36a7e39557a8d92dbc488d8f0805a03ea886dde0b",
+    "totals_seconds": {
+      "early": {
+        "CPU": 33.812539000000015,
+        "wall": 31.626564395992318
+      },
+      "late": {
+        "CPU": 66.19292699999998,
+        "wall": 61.457118678998086
+      }
+    }
+  },
+  "scope": "actual local fixed six-configuration M7-to-stitched-layout workflow; not raw CT-to-ink, coverage improvement or adoption",
+  "third_same_host_portable_source_build_and_replay": {
+    "CPU_totals_s": {
+      "early": 33.58001899999998,
+      "late": 70.83893000000002
+    },
+    "aggregate_sha256": "87b622d1a6e3536f5ec3518fad9d508fe1d68139e4b375f425f371d0d8977153",
+    "all_five_binary_sha_equal": true,
+    "all_historical_logical_outputs_equal": true,
+    "build_manifest_sha256": "428abbeeea6c21ac68a9633b56e950855fa78f62c33c4402fe8808c4a2faa073",
+    "child_jobs": 192,
+    "external_adoption": false,
+    "graphs": 144,
+    "layouts": 72,
+    "panels": [
+      {
+        "CPU_speedup": 1.9672437927873032,
+        "arms": {
+          "early": {
+            "CPU": 8.033195000000001,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 89932,
+            "max_observed_tree_processes": 5,
+            "max_sampled_PSS_incl_Python_KiB": 129158,
+            "max_sampled_RSS_incl_Python_KiB": 133000,
+            "min_available_memory_KiB": 2294740,
+            "min_free_disk_bytes": 402677760,
+            "stitch_invocations": 12,
+            "trace_invocations": 4,
+            "wall": 8.018352617000346
+          },
+          "late": {
+            "CPU": 15.803253000000002,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 89888,
+            "max_observed_tree_processes": 4,
+            "max_sampled_PSS_incl_Python_KiB": 129774,
+            "max_sampled_RSS_incl_Python_KiB": 133612,
+            "min_available_memory_KiB": 2277936,
+            "min_free_disk_bytes": 402055168,
+            "stitch_invocations": 12,
+            "trace_invocations": 12,
+            "wall": 15.459121339008561
+          }
+        },
+        "complete_layout_count_per_roster": 6,
+        "complete_layout_runs": 24,
+        "independently_verified_unique_archive_files": 696,
+        "reference_artifact_bytes": 5447038,
+        "reference_artifact_file_occurrences": 871,
+        "scope": "dev",
+        "tag": "125_z8736_w080",
+        "trace_graph_count_per_roster": 12,
+        "wall_speedup": 1.9279672617829815
+      },
+      {
+        "CPU_speedup": 2.243753443133349,
+        "arms": {
+          "early": {
+            "CPU": 15.761442999999993,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 100276,
+            "max_observed_tree_processes": 5,
+            "max_sampled_PSS_incl_Python_KiB": 154116,
+            "max_sampled_RSS_incl_Python_KiB": 162092,
+            "min_available_memory_KiB": 2319764,
+            "min_free_disk_bytes": 380469248,
+            "stitch_invocations": 12,
+            "trace_invocations": 4,
+            "wall": 14.86163077200763
+          },
+          "late": {
+            "CPU": 35.36479200000001,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 100252,
+            "max_observed_tree_processes": 4,
+            "max_sampled_PSS_incl_Python_KiB": 154784,
+            "max_sampled_RSS_incl_Python_KiB": 158636,
+            "min_available_memory_KiB": 2246248,
+            "min_free_disk_bytes": 379940864,
+            "stitch_invocations": 12,
+            "trace_invocations": 12,
+            "wall": 32.336009426013334
+          }
+        },
+        "complete_layout_count_per_roster": 6,
+        "complete_layout_runs": 24,
+        "independently_verified_unique_archive_files": 570,
+        "reference_artifact_bytes": 10927002,
+        "reference_artifact_file_occurrences": 633,
+        "scope": "held",
+        "tag": "841_b",
+        "trace_graph_count_per_roster": 12,
+        "wall_speedup": 2.175804924915728
+      },
+      {
+        "CPU_speedup": 2.010231895927204,
+        "arms": {
+          "early": {
+            "CPU": 9.785380999999987,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 89800,
+            "max_observed_tree_processes": 5,
+            "max_sampled_PSS_incl_Python_KiB": 147526,
+            "max_sampled_RSS_incl_Python_KiB": 151368,
+            "min_available_memory_KiB": 2344348,
+            "min_free_disk_bytes": 385028096,
+            "stitch_invocations": 12,
+            "trace_invocations": 4,
+            "wall": 9.314331900968682
+          },
+          "late": {
+            "CPU": 19.670885000000013,
+            "layout_invocations": 12,
+            "max_individual_RSS_KiB": 89776,
+            "max_observed_tree_processes": 4,
+            "max_sampled_PSS_incl_Python_KiB": 148750,
+            "max_sampled_RSS_incl_Python_KiB": 152592,
+            "min_available_memory_KiB": 2150424,
+            "min_free_disk_bytes": 384196608,
+            "stitch_invocations": 12,
+            "trace_invocations": 12,
+            "wall": 18.432768386992393
+          }
+        },
+        "complete_layout_count_per_roster": 6,
+        "complete_layout_runs": 24,
+        "independently_verified_unique_archive_files": 775,
+        "reference_artifact_bytes": 6540680,
+        "reference_artifact_file_occurrences": 1298,
+        "scope": "held",
+        "tag": "125_z9344_w080",
+        "trace_graph_count_per_roster": 12,
+        "wall_speedup": 1.9789683879608586
+      }
+    ],
+    "same_host": true,
+    "source_review_manifest_sha256": "5878223bcce26625b648c16bdd2a73e23ff6bea062173dc06e0555eec8df66c6",
+    "summary_sha256": "b4317acbc6eedc55767faf115ef6ad1efe73510cd1228dd682229b8ff0b56adb",
+    "wall_totals_s": {
+      "early": 32.19431528997666,
+      "late": 66.22789915201429
+    },
+    "workflows": 12
+  }
+}

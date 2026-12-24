@@ -1,0 +1,41 @@
+[
+  {
+    "patch_r": 4,
+    "bridge": 28,
+    "skip_cost": 0.35,
+    "branches": [
+      {
+        "min_votes": 4
+      },
+      {
+        "min_votes": 6
+      }
+    ]
+  },
+  {
+    "patch_r": 3,
+    "bridge": 20,
+    "skip_cost": 0.2,
+    "branches": [
+      {
+        "min_votes": 4
+      },
+      {
+        "min_votes": 6
+      }
+    ]
+  },
+  {
+    "patch_r": 5,
+    "bridge": 36,
+    "skip_cost": 0.5,
+    "branches": [
+      {
+        "min_votes": 4
+      },
+      {
+        "min_votes": 6
+      }
+    ]
+  }
+]

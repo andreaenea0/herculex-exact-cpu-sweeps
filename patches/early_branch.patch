@@ -1,0 +1,149 @@
+--- a/trace_batch_port.c
++++ b/trace_batch_port.c
+@@ -67,6 +67,50 @@
+  closedir(t);return n==1;
+ }
+ #endif
++#ifdef HX_SERIAL_NATIVE_COMPAT
++/* Plan contains groups of truly early (post-edge-index) settings and fixed late
++   min-vote alternatives. All plans validated before mapping native input. No
++   external anchors in nested mode, no resumption/stale cache, fresh output tree. */
++static int hx_early_num(json_object *v,double lo,double hi) {
++    if(!v || !(json_object_is_type(v,json_type_double)||json_object_is_type(v,json_type_int))) return 0;
++    double x=json_object_get_double(v);
++    return isfinite(x) && x>=lo && x<=hi;
++}
++static json_object *hx_early_plan(const char *path) {
++    struct stat st;
++    if(stat(path,&st)||!S_ISREG(st.st_mode)||st.st_size<=0||st.st_size>65536) return NULL;
++    json_object *arr=json_object_from_file(path);
++    if(!arr) return NULL;
++    if(!json_object_is_type(arr,json_type_array)||
++       !json_object_array_length(arr)||json_object_array_length(arr)>16) goto fail;
++    size_t total=0;
++    for(size_t a=0;a<json_object_array_length(arr);a++) {
++        json_object *g=json_object_array_get_idx(arr,a),*late=NULL;
++        if(!g||!json_object_is_type(g,json_type_object)) goto fail;
++        json_object_object_foreach(g,key,val) {
++            if(!strcmp(key,"patch_r")) {if(!hx_early_num(val,1.,8.)) goto fail;}
++            else if(!strcmp(key,"bridge")) {if(!hx_early_num(val,1.,128.)) goto fail;}
++            else if(!strcmp(key,"skip_cost")) {if(!hx_early_num(val,0.,1.)) goto fail;}
++            else if(!strcmp(key,"branches")) late=val;
++            else goto fail;
++        }
++        if(!late || !json_object_is_type(late,json_type_array) ||
++           !json_object_array_length(late) || json_object_array_length(late)>16) goto fail;
++        total+=json_object_array_length(late); if(total>64) goto fail;
++        for(size_t b=0;b<json_object_array_length(late);b++) {
++            json_object *r=json_object_array_get_idx(late,b);
++            if(!r||!json_object_is_type(r,json_type_object)) goto fail;
++            json_object_object_foreach(r,key,val) {
++                if(strcmp(key,"min_votes") || !val || !json_object_is_type(val,json_type_int) ||
++                   json_object_get_int64(val)<1 || json_object_get_int64(val)>8) goto fail;
++            }
++        }
++    }
++    return arr;
++fail:
++    json_object_put(arr); return NULL;
++}
++#endif
+ static double g_skip_cost = 0.35;
+ 
+ static double clock_sec(void) {
+@@ -2875,7 +2919,8 @@
+     const char *field_dir = NULL, *surface_path = NULL, *axis_path = NULL, *out_dir = NULL;
+     const char *save_graph_dir = NULL;
+     const char *anchor_dir = NULL;
+-    const char *fork_plan=NULL;
++    const char *fork_plan=NULL, *early_plan=NULL;
++    json_object *early_groups=NULL,*early_late=NULL;
+     double anchor_weight = 20.0;
+     const char *sample = "unknown", *scan = "unknown";
+     int64_t box[6] = {0, 0, 0, 0, 0, 0};
+@@ -2936,6 +2981,7 @@
+         else if (!strcmp(argv[i], "--min-votes") && i + 1 < argc)
+             min_votes = atoi(argv[++i]);
+         else if (!strcmp(argv[i], "--cpu-branch-plan") && i + 1 < argc) fork_plan=argv[++i];
++        else if (!strcmp(argv[i], "--cpu-early-branch-plan") && i + 1 < argc) early_plan=argv[++i];
+         else if (!strcmp(argv[i], "--anchor") && i + 1 < argc)
+             anchor_dir = argv[++i];
+         else if (!strcmp(argv[i], "--anchor-weight") && i + 1 < argc)
+@@ -2990,6 +3036,21 @@
+     (void)device_patches;
+     if (draw_jobs < 1)
+         draw_jobs = 1;
++    if(early_plan) {
++#ifndef HX_SERIAL_NATIVE_COMPAT
++        fprintf(stderr,"Early branch plan requires Linux serial OpenMP CPU-only build.\n"); return 2;
++#else
++        if(omp_get_max_threads()!=1 || !hx_single_thread_now() || draw_jobs!=1 ||
++           fork_plan || save_graph_dir || anchor_dir || source || !surface_path ||
++           field_dir || !out_dir || require_device || cuda_crest_wanted || graph_wanted || cuda_flow_wanted) {
++            fprintf(stderr,"Early plan requires local --surface, --no-device, --draw-jobs 1, no other plan/anchor/save-graph, OMP_NUM_THREADS=1.\n"); return 2;
++        }
++        early_groups=hx_early_plan(early_plan);
++        if(!early_groups) {fprintf(stderr,"Invalid early branch plan.\n");return 2;}
++        struct stat st;
++        if(!lstat(out_dir,&st)||errno!=ENOENT) {fprintf(stderr,"Early plan destination must be absent.\n");json_object_put(early_groups);return 2;}
++#endif
++    }
+     HxAxisKnot *axis = NULL;
+     int64_t axis_count = 0;
+     if (load_axis_json(axis_path, &axis, &axis_count)) {
+@@ -3538,6 +3599,38 @@
+     free(cur);
+ 
+     stage_done("edge_index");
++#ifdef HX_SERIAL_NATIVE_COMPAT
++    if(early_groups) {
++        if(!hx_single_thread_now()||mkdir(out_dir,0700)!=0) return 2;
++        double pref=clock_sec()-t0,stage_age=clock_sec()-stage_from;
++        size_t count=json_object_array_length(early_groups);
++        int launch=0;
++        printf("trace early plan: share native crest and direct edge index across %zu groups (%.2fs)\n",count,pref);
++        for(size_t gi=0;gi<count;gi++) {
++            if(!hx_single_thread_now()) return 2;
++            fflush(NULL);
++            pid_t ch=fork();
++            if(ch<0){perror("early fork");return 2;}
++            if(ch==0) {
++                json_object *r=json_object_array_get_idx(early_groups,gi),*val;char *dst=NULL;
++                if(asprintf(&dst,"%s/group-%03zu",out_dir,gi)<0) return 2;
++                out_dir=dst;
++                if(json_object_object_get_ex(r,"patch_r",&val)) max_patch_mul=json_object_get_double(val);
++                if(json_object_object_get_ex(r,"bridge",&val)) bridge_reach=json_object_get_double(val);
++                if(json_object_object_get_ex(r,"skip_cost",&val)) g_skip_cost=json_object_get_double(val);
++                if(!json_object_object_get_ex(r,"branches",&early_late)) return 2;
++                t0=clock_sec()-pref;stage_from=clock_sec()-stage_age;
++                launch=1;break;
++            }
++            int status=0;pid_t done;
++            do {done=waitpid(ch,&status,0);} while(done<0&&errno==EINTR);
++            if(done!=ch||!WIFEXITED(status)||WEXITSTATUS(status)!=0){
++                fprintf(stderr,"Early group %zu failed.\n",gi);return 1;
++            }
++        }
++        if(!launch){json_object_put(early_groups);return 0;}
++    }
++#endif
+     HxRayGrid ray_grid = {.surfels = surfels,
+         .edges = edges,
+         .adj_off = adj_off,
+@@ -3749,14 +3842,14 @@
+     }
+     free(rays);
+ 
+-    if (fork_plan) {
++    if (fork_plan || early_late) {
+ #ifndef HX_SERIAL_NATIVE_COMPAT
+         fprintf(stderr,"Batch is restricted to a single-thread Linux OpenMP CPU-only build.\n");return 2;
+ #else
+         if(omp_get_max_threads()!=1 || !hx_single_thread_now() || save_graph_dir || anchor_dir || source || !out_dir){
+           fprintf(stderr,"Batch requires one live thread, OMP_NUM_THREADS=1, no external --anchor or --save-graph, native local CPU input.\n");return 2;
+         }
+-        json_object *arr=json_object_from_file(fork_plan);
++        json_object *arr=early_late?json_object_get(early_late):json_object_from_file(fork_plan);
+         if(!arr || !json_object_is_type(arr,json_type_array) || !json_object_array_length(arr) || json_object_array_length(arr)>64) {
+           fprintf(stderr,"Batch plan must be a nonempty array with at most 64 items.\n");return 2;}
+         size_t count=json_object_array_length(arr);int launch=0;

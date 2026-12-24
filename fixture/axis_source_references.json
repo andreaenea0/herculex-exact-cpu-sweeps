@@ -1,0 +1,52 @@
+{
+  "conversion": "Preserve control_points row order and JSON numeric types; x=[[v.z,v.x,v.y] ...]; Python json.dumps({knots_z_x_y:x}) and json.dumps(x) default UTF-8 bytes without newline; exact SHA required. Source-only instructions, no coordinate payload.",
+  "dataset": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines",
+  "historical_catalog_label": "umbilicus-lines-v2.9, 4 Nov 2026; each file native level-0 XYZ",
+  "historical_catalog_url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/main/index.json",
+  "historical_local_catalog_representation_sha256": "a2090b8501ea0bae44057dbeddd39429a15231a8066d24b3bdf12cfc9805f1dd",
+  "historical_revision": "Exact matching bytes verified on immutable public repository revision 99ea1e2bba1c3d53e36406e038a1378d9f19d1e3 on 2026-12-24",
+  "pinned_availability_verification": "Both exact hash-matching source bytes obtained via immutable pinned URLs, 24 Dec 2026; no raw or derived source data included",
+  "pinned_repository_commit": "99ea1e2bba1c3d53e36406e038a1378d9f19d1e3",
+  "public_availability_checked_utc": "2026-12-24",
+  "rights": "Credits/licence are historical catalog metadata, not legal opinion or consent. Obtain authorized exact source and verify applicable use/attribution; do not redistribute raw or derived axis bytes.",
+  "scope": "Immutable public source references and exact raw/derived hashes; no download or rights grant",
+  "source_availability_currently_unverified": false,
+  "sources": [
+    {
+      "bytes": 26358,
+      "catalog_licence": "CC BY-NC 4.0",
+      "credit": "Chase Hendrick, Scrolls Center Finder (umbilicus-v1 weights)",
+      "human_CT_check": false,
+      "layout_bytes": 5365,
+      "layout_sha256": "77c96be179a36b04b803202b9f9a8f10620075ae5f88521fca8a42da8b89bbeb",
+      "points": 261,
+      "scan": "20250821151531",
+      "scroll": "PHerc0841",
+      "sha256": "620acc135a2bbe70ead9d942389a59f2008674a58deb3543b280332a14896f2b",
+      "superseded_by_do_not_substitute": "lines/PHerc0841/PHerc0841_20250821151531_finder-polished_umbilicus.json",
+      "trace_bytes": 5382,
+      "trace_sha256": "7dc12c76983a5cdeb3dde0418bfcbfd8874855f6b7ff22123585df7e7737de0d",
+      "upstream_version": "umbilicus-lines-v2.3",
+      "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0841/PHerc0841_20250821151531_finder_umbilicus.json",
+      "voxel_um": 9.366
+    },
+    {
+      "bytes": 18360,
+      "catalog_licence": "CC BY-NC 4.0",
+      "credit": "Chase Hendrick, Scrolls Center Finder v2 (coverage polish on villa's normal grids, smoothed along z)",
+      "human_CT_check": false,
+      "layout_bytes": 8212,
+      "layout_sha256": "946837c5a0a577487bf01f9559e2279e73a85fffcac7a67297b34e33d7d70954",
+      "points": 289,
+      "scan": "20250821151825",
+      "scroll": "PHerc0125",
+      "sha256": "56b1556688fa9a700c9ff639dc496cdca1801966d3401656af3ffec15b41759a",
+      "superseded_by_do_not_substitute": "lines/PHerc0125/PHerc0125_20250821151825_finder-v2-trimmed_umbilicus.json",
+      "trace_bytes": 8229,
+      "trace_sha256": "d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7",
+      "upstream_version": "umbilicus-lines-v2.7",
+      "url": "https://huggingface.co/datasets/SharpMeow/vesuvius-center-lines/resolve/99ea1e2bba1c3d53e36406e038a1378d9f19d1e3/lines/PHerc0125/PHerc0125_20250821151825_finder-v2_umbilicus.json",
+      "voxel_um": 9.362
+    }
+  ]
+}
