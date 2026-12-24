@@ -1,0 +1,46 @@
+{
+  "scope": "generated non-trivial complete L4 CT mask only; no real papyrus data or adoption claim",
+  "mask_cells": 616,
+  "mask_total": 1008,
+  "native_nonzero_before": 2067072,
+  "native_nonzero_after": 1652672,
+  "branch_file_counts": [
+    [
+      "000-000",
+      15,
+      2
+    ],
+    [
+      "000-001",
+      15,
+      2
+    ],
+    [
+      "001-000",
+      15,
+      2
+    ],
+    [
+      "001-001",
+      15,
+      2
+    ],
+    [
+      "002-000",
+      15,
+      2
+    ],
+    [
+      "002-001",
+      15,
+      2
+    ]
+  ],
+  "negative_cases": [
+    "synthetic-as-real rejected",
+    "changed raw mask refused"
+  ],
+  "stock_stitch_sha256": "0d291d5d99d70a717573067a4558f747c63a622110fdf7f610716cc2c01d7a49",
+  "source_receipt_sha256": "d72fac46b16b482cfa3c63fc780e35595a7393aac44c79a14ecd50edf9c00e0d",
+  "mask_sha256": "815ef1ca4f37edede1089ea98ee3775b60488b6c5ed19d1a4b22e5e5641484ca"
+}

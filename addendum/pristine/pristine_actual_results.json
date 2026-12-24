@@ -1,0 +1,263 @@
+{
+  "scope": "All three original frozen M7 panels, distinct comparison: six independent pristine upstream trace calls per unit versus staged early, exact same accelerated stitch and stock layout both arms; two counterbalanced paired repeats per panel; logical outputs all agree with historical frozen ledger. Not pristine end-to-end upstream, not sole attribution to early batching, no single configuration or full-scroll claim. Historical stronger late-batch baseline unchanged.",
+  "base_commit": "36b66bd1ab6ca5f67362d2c3947f849cc694de15",
+  "base_fixture_sha256": "e3ab624d7d4b42ca9e09b102dc5d6dd704b7441b7439113e6bc69df55ea7eb9e",
+  "historical_ledger_sha256": "68c49e0be3632d270773a4bb19599096f0bf1dc6f81d50f2798f0660b977e8ec",
+  "stock_binary_sha256": "15a421e446f4474869f785e7af7b707a3476584c7f265abc20315c4a12a32df3",
+  "original_summary_sha256": "56d585f7dedd553f0f102ebd24f2889031e136b8d8e1f78043543bb0e8ceff13",
+  "arms": {
+    "stock": {
+      "CPU": 210.06028199999997,
+      "wall": 190.34071880400006
+    },
+    "early": {
+      "CPU": 38.975779,
+      "wall": 36.554807612000104
+    }
+  },
+  "speedups": {
+    "CPU": 5.389508237923865,
+    "wall": 5.2069955017767775
+  },
+  "panels": [
+    {
+      "tag": "841_b",
+      "runs": [
+        {
+          "arm": "stock",
+          "rep": 0,
+          "CPU_s": 59.682066,
+          "wall_s": 52.99292701699994,
+          "logical_files": 635,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 0,
+          "CPU_s": 8.110935000000005,
+          "wall_s": 7.700765046000015,
+          "logical_files": 635,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 1,
+          "CPU_s": 9.2988,
+          "wall_s": 8.731397620000052,
+          "logical_files": 635,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "stock",
+          "rep": 1,
+          "CPU_s": 53.08990099999998,
+          "wall_s": 47.15826941800003,
+          "logical_files": 635,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        }
+      ],
+      "arms": {
+        "stock": {
+          "CPU": 112.77196699999999,
+          "wall": 100.15119643499997
+        },
+        "early": {
+          "CPU": 17.409735000000005,
+          "wall": 16.432162666000067
+        }
+      },
+      "CPU_speedup": 6.4775234660378205,
+      "wall_speedup": 6.094827471628168,
+      "original_actual_receipt_sha256": "0396e17de64ced37448c87a0666a3dca8517d8d464be3b2a633b99872371a4fb",
+      "original_completed_receipt_sha256": "d23189544e195a94177585bcc843871c4390025c576bfa3fa0e2299d9fe7abdb",
+      "original_private_payload_sha256": "5495cac6b82d5be6f4488429ffee397586d5d047d27ac028214537af95aab4b5"
+    },
+    {
+      "tag": "125_z8736_w080",
+      "runs": [
+        {
+          "arm": "stock",
+          "rep": 0,
+          "CPU_s": 25.582798999999998,
+          "wall_s": 23.677990522999835,
+          "logical_files": 873,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 0,
+          "CPU_s": 4.320402999999995,
+          "wall_s": 4.196915881999985,
+          "logical_files": 873,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 1,
+          "CPU_s": 4.569952000000001,
+          "wall_s": 4.244856647000006,
+          "logical_files": 873,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "stock",
+          "rep": 1,
+          "CPU_s": 21.974652999999996,
+          "wall_s": 20.394908084999997,
+          "logical_files": 873,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        }
+      ],
+      "arms": {
+        "stock": {
+          "CPU": 47.557452,
+          "wall": 44.07289860799983
+        },
+        "early": {
+          "CPU": 8.890354999999996,
+          "wall": 8.44177252899999
+        }
+      },
+      "CPU_speedup": 5.349331044710815,
+      "wall_speedup": 5.220810967909448,
+      "original_actual_receipt_sha256": "3cf8a9fd5851bd5eed5aa8cf5aee11ed9ae3d1327dc5507ffff26f21f6037c24",
+      "original_completed_receipt_sha256": "71a8681526e1c439a95057ab066bc1ee8f6daf835fc6b5e60c0ce8715f8be87a",
+      "original_private_payload_sha256": "3e12277264ab572871681bfe9e9d5951bd26a767f74aa25ba6e6c7efe7a5eb4d"
+    },
+    {
+      "tag": "125_z9344_w080",
+      "runs": [
+        {
+          "arm": "stock",
+          "rep": 0,
+          "CPU_s": 26.825008000000004,
+          "wall_s": 24.809652813000184,
+          "logical_files": 1300,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 0,
+          "CPU_s": 6.8107719999999965,
+          "wall_s": 6.129285270000082,
+          "logical_files": 1300,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "early",
+          "rep": 1,
+          "CPU_s": 5.8649170000000055,
+          "wall_s": 5.551587146999964,
+          "logical_files": 1300,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 2,
+            "stitch": 6,
+            "layout": 6
+          }
+        },
+        {
+          "arm": "stock",
+          "rep": 1,
+          "CPU_s": 22.905854999999995,
+          "wall_s": 21.30697094800007,
+          "logical_files": 1300,
+          "historical_mismatches": 0,
+          "paired_mismatches": 0,
+          "jobs": {
+            "trace": 12,
+            "stitch": 6,
+            "layout": 6
+          }
+        }
+      ],
+      "arms": {
+        "stock": {
+          "CPU": 49.730863,
+          "wall": 46.116623761000255
+        },
+        "early": {
+          "CPU": 12.675689000000002,
+          "wall": 11.680872417000046
+        }
+      },
+      "CPU_speedup": 3.9233262191901357,
+      "wall_speedup": 3.948046183081607,
+      "original_actual_receipt_sha256": "0cf409eff797408f25a75ca4e4d774e2bcf70525742079be7e2434607df19e59",
+      "original_completed_receipt_sha256": "c945831f85ae7788154b3d4876489aacb99fc90b284cc714b803885b34991abf",
+      "original_private_payload_sha256": "4f094dff490da0949a0b6a3694fbb4d84110e4e061f064bebf75d5e94d23ec93"
+    }
+  ],
+  "audit": {
+    "logical_file_checks": 11232,
+    "child_log_and_time_receipts": 228,
+    "payload_members_verified": {
+      "841_b": 570,
+      "125_z8736_w080": 696,
+      "125_z9344_w080": 775
+    }
+  },
+  "correction": "Original frozen baseline description inherited stale late-batch wording; actual command receipts and scope show six separate pristine trace calls per unit. Historical files untouched; addendum preparation corrects new frozen config only.",
+  "limits": "Source-only local validation, not an independent external reproduction or community adoption; same accelerated stitch and stock layout; no full-scroll, anatomy or single-config claim."
+}

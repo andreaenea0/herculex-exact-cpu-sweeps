@@ -1,0 +1,187 @@
+{
+  "scope": "Copied exact source-only file hashes plus private proof source digests; no private archive links or raw content. Generated partial evidence summary is a whitelist of scalar facts from the exact four private receipts named there.",
+  "base_commit": "36b66bd1ab6ca5f67362d2c3947f849cc694de15",
+  "base_manifest_sha256": "6c2b5b84f29204df24972a7cdb1620de071c7b942dca029a695ccaad84dd1d59",
+  "sources": {
+    "pristine-v2": {
+      "archive_sha256": "c5f2a9118269c7b35f0b4e75db7ff848ebf5fa04611f2b9f641dc55bff23a4cb"
+    },
+    "native-v3": {
+      "archive_sha256": "9326fc713912247eca469cae2d3518be9b0526b96315386b3c20844fca2cd6cc"
+    },
+    "mask-verified": {
+      "private_manifest_sha256": "36eb8a995abdfed4bb820ff22bd02313cc4701d05faf07e807ca1274771b4610",
+      "upstream_commit": "c1fe85f73371fb6f9c4eab254bbe1e91dc6d7f5b"
+    },
+    "native-v3-full-mask-normal": {
+      "archive_sha256": "bce09e65b0583603a132c77ce9307c50d59adc9adaecf6d06be5e3194cfd6b7e"
+    }
+  },
+  "copied_files": {
+    "LICENSE": {
+      "origin": "pristine-v2",
+      "source_member": "LICENSE",
+      "sha256": "1779d595e7d2c00d475c6c5fc8cfc14bcaf30622750eb8b35ec69054ad2f9fc6"
+    },
+    "LICENSE.upstream": {
+      "origin": "pristine-v2",
+      "source_member": "LICENSE.upstream",
+      "sha256": "01c8ef58c0facc83e9be3487fdf6a465c2b25981a487e87d69375fc5ec9e8399"
+    },
+    "pristine/README.md": {
+      "origin": "pristine-v2",
+      "source_member": "README.md",
+      "sha256": "765e4306840a93c56ed9a6dc6446d5e84ac436f71fac28ec2ab0e9b4ca681fe9"
+    },
+    "pristine/WRAPPER_SMOKE_RECEIPT.json": {
+      "origin": "pristine-v2",
+      "source_member": "WRAPPER_SMOKE_RECEIPT.json",
+      "sha256": "3994ab55e16086dee951ce388cbd9b9507e6fe2ffa784dd149926869e412421a"
+    },
+    "pristine/build_stock.py": {
+      "origin": "pristine-v2",
+      "source_member": "build_stock.py",
+      "sha256": "2e222191903beef39315e4982499528013fdf1bb12c5b727cb83074f0a5cc170"
+    },
+    "pristine/prepare_pristine.py": {
+      "origin": "pristine-v2",
+      "source_member": "prepare_pristine.py",
+      "sha256": "defc8365d3e350feb6f203fd0d8c3e0aa76c7a99d7e1e23da0a2cdc2d0b78a92"
+    },
+    "pristine/pristine_workflow.py": {
+      "origin": "pristine-v2",
+      "source_member": "pristine_workflow.py",
+      "sha256": "674e1a15bfe2e08c1869671c5b5d0aa42fc3d627a3aa443baa007b6037d02dbd"
+    },
+    "pristine/run_pristine.py": {
+      "origin": "pristine-v2",
+      "source_member": "run_pristine.py",
+      "sha256": "bbcf8b03d40ca414f3e589e704d12d08c9a03eb6ba2fa00b89942707b8c8085a"
+    },
+    "pristine/verify_pristine.py": {
+      "origin": "pristine-v2",
+      "source_member": "verify_pristine.py",
+      "sha256": "56d5f48994a454da443e6b8c8090ddb681d2fe49b76a00b48a9b9bd810070844"
+    },
+    "pristine/pristine_actual_results.json": {
+      "origin": "pristine-v2",
+      "source_member": "pristine_actual_results.json",
+      "sha256": "db05d7f288a65a87e491a9cd6ea2ca99307800b34ff3b3bc687c5d4952e782d0"
+    },
+    "pristine/pristine_stock_build_evidence.json": {
+      "origin": "pristine-v2",
+      "source_member": "pristine_stock_build_evidence.json",
+      "sha256": "765c410116fe068105db8978425311c217bf5d536b4dc3300ff1092d1ee96cc4"
+    },
+    "evidence/pristine_v2_validation.json": {
+      "origin": "pristine-v2",
+      "source_member": "DRAFT_VALIDATION.json",
+      "sha256": "93a01d3c15408f8e6d273ae8462101be55ad3f0408ddbe45b877c60e88dbe464"
+    },
+    "native/sweep_dispatch.py": {
+      "origin": "native-v3",
+      "source_member": "sweep_dispatch.py",
+      "sha256": "49da2c8588a706ae2f9294c2c7602858acc29611478dbfee578d149211e3398c"
+    },
+    "native/sweep_units.py": {
+      "origin": "native-v3",
+      "source_member": "sweep_units.py",
+      "sha256": "19577bf2f632a463087cfbb96802fe5694931b33a0b458107dfc57c4002c7302"
+    },
+    "native/pipeline_trace_sweep.patch": {
+      "origin": "native-v3",
+      "source_member": "pipeline_trace_sweep.patch",
+      "sha256": "6769fdf93960a3f594175fbbfe2099b72ee16a5a230974c12543aac7d9759b06"
+    },
+    "native/roster_preflight_hardening.patch": {
+      "origin": "native-v3",
+      "source_member": "roster_preflight_hardening.patch",
+      "sha256": "e245bb11a2ce48dc8162ca6226ec82393034deb7305b62fce5f51cf12997e18c"
+    },
+    "native/test_roster_preflight.py": {
+      "origin": "native-v3",
+      "source_member": "test_roster_preflight.py",
+      "sha256": "91186e7be633b1fd57534e4683e737746a6f037b2f6cba5d571cdd7a79a64820"
+    },
+    "native/test_routing.py": {
+      "origin": "native-v3",
+      "source_member": "test_routing.py",
+      "sha256": "ac44f2b76e6b64175a3835d367191065936a27720bf871ad0e85477321e3ed92"
+    },
+    "native/test_real_fixture_route.py": {
+      "origin": "native-v3",
+      "source_member": "test_real_fixture_route.py",
+      "sha256": "b1b84322adb071b665a48032e99a60f3c11e7526e9367c56c34bd6bf5f9dc760"
+    },
+    "evidence/native_v2_real_fixture_receipt.json": {
+      "origin": "native-v3",
+      "source_member": "REAL_FIXTURE_ROUTE_RECEIPT.json",
+      "sha256": "d70bdd7c780a04a84726a077e03f4d9cb53331efe62c64bf39f1c278ca878ab6"
+    },
+    "evidence/native_v2_default_route_regression.json": {
+      "origin": "native-v3",
+      "source_member": "DEFAULT_ROUTE_REGRESSION_RECEIPT.json",
+      "sha256": "40fa2b2bcd3948be086f9943b0beaa9f7e567463358dd249100456bd1f604d89"
+    },
+    "evidence/native_v3_roster_preflight.json": {
+      "origin": "native-v3",
+      "source_member": "ROSTER_PREFLIGHT_RECEIPT.json",
+      "sha256": "7904631017f3cac90e1045c6e9811cbefb9d54a59bbd0dba11a7052d073ffac9"
+    },
+    "evidence/native_v3_hardening_receipt.json": {
+      "origin": "native-v3",
+      "source_member": "V3_HARDENING_RECEIPT.json",
+      "sha256": "45967ca77ffe928429018ff305814d067c3c7fc1d5c3aa419e63e00d35da4a87"
+    },
+    "mask/masked_stitch.py": {
+      "origin": "mask-verified",
+      "source_member": "masked_stitch.py",
+      "sha256": "14c7893824793d67e7b83df52f27d587841773b18fa81cdc985cbd22de257198"
+    },
+    "mask/test_masked_synthetic.py": {
+      "origin": "mask-verified",
+      "source_member": "test_masked_synthetic.py",
+      "sha256": "4948ddbf8dd53d30b0ed77977dc794b3eaec8c2e1a983db4465f01503c856950"
+    },
+    "evidence/mask_synthetic_receipt.json": {
+      "origin": "mask-verified",
+      "source_member": "SYNTHETIC_RECEIPT.json",
+      "sha256": "c8d4836ee29be7099be5b07c09672f6c1065bcd7e1f2315d2061a509bb2a9c91"
+    },
+    "evidence/full_normal_admission_summary.json": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "ADMISSION_HASH_SUMMARY.json",
+      "sha256": "9a504d5f4b56c1e9538c8ccf5c84701e6ded0d4dc44cf823136c850e3892c64f"
+    },
+    "evidence/full_normal_exact_receipt.json": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "NORMAL_ROUTE_EXACT_RECEIPT.json",
+      "sha256": "3a48bbec13d89de8f2f6b519c431a03da47a99eb1efe9d533a4216076a1596d4"
+    },
+    "evidence/full_normal_stitch_file_fingerprints.json": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "STITCH_FILE_FINGERPRINTS.json",
+      "sha256": "50c80b042346b99d8afa72357a4c813ba417d457a701fc21bd9c57feb80a0d41"
+    },
+    "evidence/full_normal_predeclared_plan.md": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "PREDECLARED_COMPARATOR.md",
+      "sha256": "bd003219ab701faf53dc30f1fccd826a2f16d77876719246819c521c2db27837"
+    },
+    "evidence/full_normal_execution_note.md": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "EXECUTION_NOTE.md",
+      "sha256": "9c5be6f7e168f5685d52f35f18c63e3002cfaeb99f86e872db3d250e07e76504"
+    },
+    "native/prepare_normal.py": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "prepare_normal.py",
+      "sha256": "ac56037001f9945f59f9d05ec068a6a2a5267ca57de36d64f4533c70c863b895"
+    },
+    "native/run_normal.py": {
+      "origin": "native-v3-full-mask-normal",
+      "source_member": "run_normal.py",
+      "sha256": "4cf4a59322aa22c60c0cb9002aa156829bf864c2c0d2ab681ddc9bbbebb25bff"
+    }
+  }
+}

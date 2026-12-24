@@ -1,0 +1,13 @@
+{
+  "kind": "official-existing",
+  "scroll": "REPLACE_WITH_EXACT_SCAN_SCROLL",
+  "scan": "REPLACE_WITH_EXACT_SCAN_ID",
+  "complete_L4": false,
+  "L0_shape": [0, 0, 0],
+  "L4_shape": [0, 0, 0],
+  "mode": "ct",
+  "source_L4_url": "REPLACE_WITH_ACTUAL_AUTHORIZED_SOURCE_URL",
+  "cache_npy_sha256": "REPLACE_WITH_VERIFIED_COMPLETE_CACHE_DIGEST",
+  "depth": 0.0,
+  "source_provenance": "REPLACE_WITH_ACTUAL_INDEPENDENTLY_AUTHORIZED_COMPLETE_SOURCE_ACQUISITION_RECEIPT"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "ACTUAL_BOUNDED_NORMAL_DEFAULT200_EXACT_PASS",
+  "scope": "real bounded local PH125 normal native trace --sweep default200 with genuine complete official CT planner mask, simultaneous pristine stock trace and native stock stitch comparison; no timing",
+  "normal_route_receipt_sha256": "3a48bbec13d89de8f2f6b519c431a03da47a99eb1efe9d533a4216076a1596d4",
+  "full_source": {
+    "verified_present_keys": 98,
+    "declared_absent_fill_keys": 177,
+    "present_payload_bytes": 205520896,
+    "full_cache_sha256": "b009ad630c932cb889a2853502dc6d8ae6e1f0a60fb9da71ad22732bef602a79",
+    "mask_true_cells": 74430477,
+    "mask_raw_sha256": "e4c16207031e007e07af2fa47057442d02842b6e7272d287aa9496c45bba329e",
+    "mask_packed_sha256": "84e38c6b904257156df17bb2b9a8585ec78d68582965de2ee0c65bda31336571"
+  },
+  "actual_trace": {
+    "staged_calls": 2,
+    "pristine_calls": 12,
+    "paired_graph_record_checks": 12,
+    "all_graphs_nonempty": true
+  },
+  "actual_stitch": {
+    "calls_each_arm": 6,
+    "matched_variant_trees": 6,
+    "paired_file_checks": 342,
+    "piece_count_each_arm_summed_over_six_alternatives": 48
+  },
+  "stock_synthetic_isolation_sentinels_unchanged": true,
+  "limits": "Full CT mask verified, but bounded archived local boxes are explicit local plan, not actual whole-scan stock planner roster. Native path lookup only stubbed to avoid new runner build. No stock cache simulation, timing, layout, area improvement, external use/adoption or full-scroll claim."
+}

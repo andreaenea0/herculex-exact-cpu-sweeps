@@ -1,0 +1,83 @@
+{
+  "scope": "bounded experimental local units with genuine complete stock CT-derived mask; not native whole-scan roster",
+  "admitted": true,
+  "full_source": {
+    "source_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/4",
+    "metadata_sha256": "04011de63806440610a80297577ce30fdef557480718f12c292fc3675f24c73f",
+    "listing_sha256": "206f173ee697eb7b9253721e7e69db12b34bc5352b57cdbe9f36fcb4fed89749",
+    "acquisition_receipt_sha256": "80279caee1217067567dbe73c8243689b05eb8aff210d4c413b8e2ba37625334",
+    "cache_npy_sha256": "b009ad630c932cb889a2853502dc6d8ae6e1f0a60fb9da71ad22732bef602a79",
+    "official_present_keys_verified": 98,
+    "official_absent_fill_keys_verified": 177,
+    "retained_prior_present_keys_verified": 8,
+    "absent_format_declared_fill_voxels": 165660719,
+    "present_payload_bytes": 205520896,
+    "shape_L4": [
+      1303,
+      525,
+      525
+    ],
+    "shape_L0": [
+      20840,
+      8387,
+      8387
+    ],
+    "source_summary_sha256": "4b2fca8cdb69342a9ac355201aaef9c0851ae7d8e2027ddc80f404eb112ffda2",
+    "mask_complete_sha256": "c2cc9b51e6e910f05430692e84ffe890cc0df9b6aa82d4d1d1b0240ab01a71ad"
+  },
+  "full_mask": {
+    "mode": "ct",
+    "depth": 0.0,
+    "plan_sha256": "0f8ad82addf94ea757c030af5aac35bb56f9501464919a3e52ed97c7612df7ef",
+    "fetch_sha256": "0149eb3c3ade96ff4ed0cf2abd59f0a3ab865cb70da848c8d918d5d2c7f63247",
+    "full_mask_recomputed_exact": true,
+    "raw_mask_sha256": "e4c16207031e007e07af2fa47057442d02842b6e7272d287aa9496c45bba329e",
+    "packed_mask_sha256": "84e38c6b904257156df17bb2b9a8585ec78d68582965de2ee0c65bda31336571",
+    "mask_shape": [
+      1303,
+      525,
+      525
+    ],
+    "mask_cells": 74430477
+  },
+  "slabs": [
+    {
+      "name": "unit_z09216_09344",
+      "unmasked_npy_sha256": "6974f5e86792cc673f17ecaef02b374b839e2652f4aae55a7ab213a4d2de3e5c",
+      "unmasked_native_sha256": "b5ff54ab71b7036e92e19e54591c2335bc80e9bb3e3ff7a4e6fef69d72166de2",
+      "masked_native_sha256": "b5ff54ab71b7036e92e19e54591c2335bc80e9bb3e3ff7a4e6fef69d72166de2",
+      "nonzero_before": 1181272,
+      "nonzero_after": 1181272,
+      "would_zero_nonzero": 0,
+      "masked_npy_sha256": "6974f5e86792cc673f17ecaef02b374b839e2652f4aae55a7ab213a4d2de3e5c"
+    },
+    {
+      "name": "unit_z09280_09408",
+      "unmasked_npy_sha256": "9ecc2473cd6d9aa7f918bcf4cee516d0aedd0ee3d272ace2133662f662b28625",
+      "unmasked_native_sha256": "0a42e25f0a05da8a531090f78a71a64bcb07b9e4231e5124aa3f58d8bff693f9",
+      "masked_native_sha256": "0a42e25f0a05da8a531090f78a71a64bcb07b9e4231e5124aa3f58d8bff693f9",
+      "nonzero_before": 1109260,
+      "nonzero_after": 1109260,
+      "would_zero_nonzero": 0,
+      "masked_npy_sha256": "9ecc2473cd6d9aa7f918bcf4cee516d0aedd0ee3d272ace2133662f662b28625"
+    }
+  ],
+  "route_sha256": {
+    "pipeline_trace_sweep.patch": "6769fdf93960a3f594175fbbfe2099b72ee16a5a230974c12543aac7d9759b06",
+    "sweep_dispatch.py": "49da2c8588a706ae2f9294c2c7602858acc29611478dbfee578d149211e3398c",
+    "sweep_units.py": "19577bf2f632a463087cfbb96802fe5694931b33a0b458107dfc57c4002c7302"
+  },
+  "predeclared_flags": {
+    "trace_min_nodes": 200,
+    "tile_z": 128,
+    "tile_yx": 160,
+    "stride": 8,
+    "draw_jobs": 1,
+    "stitch_min_nodes": 400,
+    "neighbours": 4,
+    "neighbours_trust": true,
+    "scope": "no timing; all six configs; genuine full planner mask on both local slabs and stitch"
+  },
+  "limitations": "No official whole-scan units plan; bounded archived fixture boxes. No trace or stitch execution in admission.",
+  "actual_private_admission_sha256": "1809d97e810c497705b64f2382942b847cf80039cd75820ba04a0bb6c65ee564"
+}

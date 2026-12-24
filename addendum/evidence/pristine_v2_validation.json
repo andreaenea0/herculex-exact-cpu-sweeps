@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "all_five_python_sources_parse": true,
+    "exact_base_manifest_verified": true,
+    "stock_command_dry_run_verified": true,
+    "all_three_panels_fresh_strict_prepare_using_six_existing_exact_binaries": true,
+    "prepared_harness_import_binary_hash_checks": true,
+    "stock_and_early_workflow_ast_equal_to_measured_harness": true,
+    "independent_readonly_legacy_payload_audit": true,
+    "logical_file_checks": 11232,
+    "child_log_and_time_receipts": 228,
+    "payload_members_verified": 2041,
+    "actual_cpu_speedup": 5.389508237923865,
+    "actual_wall_speedup": 5.2069955017767775,
+    "source_only_whitelist_and_private_path_scan": true,
+    "real_v2_one_pair_wrapper_and_independent_verification": true,
+    "v2_smoke_logical_checks": 1746,
+    "v2_smoke_job_receipts": 38,
+    "v2_smoke_raw_payload_members": 648,
+    "original_draft_zip_sha256": "59de5f08150593912e4cf7e416ee4207e7f4c4a6580ded3f634a51bd6f6add0c"
+  },
+  "scope": "Private V2 source-only draft. One real fixed panel stock/early usability check completed through V2 wrapper and verifier; no full timing rerun, no new data or compilation, no public disclosure.",
+  "limitations": "V2 one-pair smoke test verifies the actual wrapper on one panel only; it is not additional timing evidence. V2 full three-panel or reverse-order run not executed. Exact full-run comparison remains independent original benchmark. Base and first draft immutable. Strict preparation used the already rebuilt exact stock executable in an adapted build receipt; no new compilation.",
+  "validated_files": {
+    "LICENSE": "1779d595e7d2c00d475c6c5fc8cfc14bcaf30622750eb8b35ec69054ad2f9fc6",
+    "LICENSE.upstream": "01c8ef58c0facc83e9be3487fdf6a465c2b25981a487e87d69375fc5ec9e8399",
+    "README.md": "765e4306840a93c56ed9a6dc6446d5e84ac436f71fac28ec2ab0e9b4ca681fe9",
+    "WRAPPER_SMOKE_RECEIPT.json": "3994ab55e16086dee951ce388cbd9b9507e6fe2ffa784dd149926869e412421a",
+    "build_stock.py": "2e222191903beef39315e4982499528013fdf1bb12c5b727cb83074f0a5cc170",
+    "prepare_pristine.py": "defc8365d3e350feb6f203fd0d8c3e0aa76c7a99d7e1e23da0a2cdc2d0b78a92",
+    "pristine_actual_results.json": "db05d7f288a65a87e491a9cd6ea2ca99307800b34ff3b3bc687c5d4952e782d0",
+    "pristine_stock_build_evidence.json": "765c410116fe068105db8978425311c217bf5d536b4dc3300ff1092d1ee96cc4",
+    "pristine_workflow.py": "674e1a15bfe2e08c1869671c5b5d0aa42fc3d627a3aa443baa007b6037d02dbd",
+    "run_pristine.py": "bbcf8b03d40ca414f3e589e704d12d08c9a03eb6ba2fa00b89942707b8c8085a",
+    "verify_pristine.py": "56d5f48994a454da443e6b8c8090ddb681d2fe49b76a00b48a9b9bd810070844"
+  }
+}

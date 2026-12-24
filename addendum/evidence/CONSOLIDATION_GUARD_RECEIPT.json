@@ -1,0 +1,11 @@
+{
+  "scope": "Consolidation metadata-only guard check against previously completed local receipts, no new CT fetch, scientific child, timing or output creation.",
+  "guard_sha256": "8ae1ad5d969086784e3b55920f9d0d4abf6bf6dd8c231144a2248d09ccfd1a98",
+  "actual_completed_normal_route_marker_sha256": "66cf3bee0666f3de9c1888b3513f7da5adfb58b997740d8e64c043da36f0cc26",
+  "actual_completed_normal_sidecar_marker_sha256": "019582f39e050d5df961101d3dc9256cee181bbf7453e4c5609a2ffb0639a166",
+  "actual_completed_normal_packed_mask_sha256": "84e38c6b904257156df17bb2b9a8585ec78d68582965de2ee0c65bda31336571",
+  "actual_completed_normal_marker_and_packed_mask_gate": "PASS",
+  "historical_unmasked_fixture_marker_sha256": "50dd9b7d58d97d267ac2b9ec413f6e10f9d4a973b8c12f481793585fa9824af1",
+  "historical_unmasked_fixture_gate": "REJECT before mask access (unmasked scope)",
+  "limitations": "Metadata marker/packed mask hash only: does not establish source or derive a mask. Complete actual normal/default200 scientific proof is earlier verified receipt, not this check."
+}

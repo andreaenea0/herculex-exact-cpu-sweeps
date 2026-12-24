@@ -1,0 +1,253 @@
+{
+  "scope": "Wrapper usability check only; one fixed stock/early pair, no comparative timing result.",
+  "result": "PASS",
+  "fixed_panel": "125_z8736_w080",
+  "complete_workflows": 2,
+  "logical_checks": 1746,
+  "job_receipts": 38,
+  "payload_members_verified": 648,
+  "runs": [
+    {
+      "arm": "stock",
+      "rep": 0,
+      "logical_fingerprints": 873,
+      "historical_mismatches": 0,
+      "paired_mismatches": 0,
+      "child_invocations": {
+        "trace": 12,
+        "stitch": 6,
+        "layout": 6
+      },
+      "log_and_time_hashes": [
+        {
+          "category": "trace",
+          "log_sha256": "af43f671ac274baf2ba484489c0ef7943e3c7e97fd24b37a362bd15671f00a20",
+          "time_receipt_sha256": "349916eb04ff889f715aa27dee1d62b266edfba98715b58b46f512f38c6291f3"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "f1dc7ff8825afdbf5e8cb8c331160b03a7f51097f916d5e8f1379ce6edef2fc2",
+          "time_receipt_sha256": "90372cff36c776898fe191b68cfd27194e9f261db45ce1eaaf5ac90176db22a7"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "e0cfd65746ffaff40943052da22243965b78a202683567115dedacf43012088e",
+          "time_receipt_sha256": "c112d87a5485dcbb67f62133da2b7e7681eaa1406178c7301370c95c7f63a7ad"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "f04c1a97acc807d62d5d592bc80db44358d031bd01b70a83223489c69735275c",
+          "time_receipt_sha256": "fc52ed1f03a345bacfb644410127f5509e2fb0877b82393714381ec7bef3365a"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "d2d884c2f12d10065c0efbae64cc6c8d25df4e3f52088f45efead158c7b810a9",
+          "time_receipt_sha256": "d62ea2665e57b654cfc08151bf219b8d560f4ac3370d0fa4c630ae5c3959e5cf"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "313e3c2a1b74a717b76bda985e7240f720cd4a291b5afd359afc6d7ce9c717d3",
+          "time_receipt_sha256": "849ac3037d83adaac65c596a9ebc9ae336105275a22d91c640aa8ddb90d05e72"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "66c857fa03c90a89a2ce38eb46b81d4887fdbcdcc071f3247d915a961404d7ad",
+          "time_receipt_sha256": "29dfa74a75a3147928e43241d7e1ba1d12abe5876d74bce8069c8d90bfcbbd05"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "dd0db5ec612a93b9fd84ba497809fbb7ea6f0949cf52eabe5621999a3c4585ac",
+          "time_receipt_sha256": "5fb139e03cb0448f24ee2da6b3827f5a5790caafe309925a8ae39719593436dd"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "29c5ca7b10e763fc02f62c5adc338e895ef8197c160bddf48dbd728feb618fdc",
+          "time_receipt_sha256": "b239d8f8e2e59f6b785afdec5872d6f90da78b0a55e46115b600a3765ac31e21"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "bb2f3a8b74fc4617ae72dbee6b5b26bb4650214df5ce7c4852a36683fb2a8a6c",
+          "time_receipt_sha256": "67a2437acc899c2c99d66acf5255b1d5a425d716d8c1a322b2a475283cdb2069"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "64dc77423a7ce3d115aaee86122d9f864f8d9b0e49425626de42bd210eb032d6",
+          "time_receipt_sha256": "a6124f830c4648d4db1a353e135355b77547335c81d44a52db822c0fb0f318e4"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "f0ca7b5071c54adb608debd181ef1ecbee65bae678330943590cf24ec8a61900",
+          "time_receipt_sha256": "2e0a85c57887d091718b6a0183c80ba0fbd1b2901fa3769ce9ecdf2491962706"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "3fb864656d37c492fa3b715c3059ed938add9ca40d0b7ef56ad6e4aafe6090ca",
+          "time_receipt_sha256": "e4a27e3bbb73a7f0759aa2f1fb261e74fc2e1bb76004c2f0bb80de7e796467b1"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "e0c39925c777012c3b0fcfb73d32b54ab7bdf8ae967c4e75fdef3ab672c8648f",
+          "time_receipt_sha256": "388e1f4a60735871c9fee78848f271ce4e4d43387398ee090715cc6fbf7cc9bc"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "6dd36a525415ce105249d7877ce61e39ca68e8f4b5e8dd8951222475a30a10eb",
+          "time_receipt_sha256": "7c8086e4871982747d98adf58a90ad92fc47141f5a95c2fda8166f6a1c53d77c"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "f1a4311970e7914bacd4b958fd1832cf1a7f1b65ac48fba241fe4ac0073aa933",
+          "time_receipt_sha256": "88fad5bb3b11526171f910c86fd34441869463df2e60bb0a93923cfce87e0b88"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "2c907c1cbdde7a9f2fc7ded786ea46b47218b41e2905ffc28cd407f0bd4756da",
+          "time_receipt_sha256": "f4f6e731af58cdef252ee9a14524a9724f585871a0a61b52bd63e7b0c40fcf95"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "39bd65872a7e51e35aedb3c51391f6edcf1fc2cb260282ae609069295e4c8242",
+          "time_receipt_sha256": "ef45e1222a77480de9d519fb1ec3e0088361bb3c5b89d85ec5a0e229287d6934"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "d3571b1cc12d4f808ac3e613abda27eb66ecc8e413dc9a759186c12976b4462b",
+          "time_receipt_sha256": "2448287d2ca08459d1e880cd913a14ef49fdeeb66502d478bd5c19c713baab68"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "be53763d62657616f3732307dbaeb643f03e15b740062335565565572b171197",
+          "time_receipt_sha256": "34abe3b10a316e80459a8f00da198823cdee0462c2405af492a748c68ef18fb7"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "74760e89913030e37d301a5e6a2ccb7478c6451994a6ec7fb6fff8638f5362f3",
+          "time_receipt_sha256": "42a83411c3e5ed37f96f5158baa925b68f015ed9464942fe0938dab8428817db"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "268c394f3a38931c2d314bf31a4a654f6cc1feca61acc28269587aecf1637e64",
+          "time_receipt_sha256": "1368b177ac6a3aa82f2d907758291b25f4b2ec9e7d8676ff7a2e94d7e97b1228"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "7c460343f69663398f9e05075090e1daec2e78c9cdb9510894f1ca694bf80113",
+          "time_receipt_sha256": "134f4c77738f094b7e58d9e7526c754675f96ef244c545ab02d5e843000b386a"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "26164be101f3dddbd0c5ae3144eee16cc9d63e6a3aeba8d3bcb918e3ca86a575",
+          "time_receipt_sha256": "90b0f7467de246d17b03e9f5ce0390704524eb88e7d1d39dbc479694006a46bc"
+        }
+      ]
+    },
+    {
+      "arm": "early",
+      "rep": 0,
+      "logical_fingerprints": 873,
+      "historical_mismatches": 0,
+      "paired_mismatches": 0,
+      "child_invocations": {
+        "trace": 2,
+        "stitch": 6,
+        "layout": 6
+      },
+      "log_and_time_hashes": [
+        {
+          "category": "trace",
+          "log_sha256": "c9c399ebc16d70ede7ff776c0c71535225903bdd81f9e446a396e11e4284791b",
+          "time_receipt_sha256": "d5b41f8af9500b587b5c9031cdd4dd19103dc76be1ed3336ef812d4bd183f3f5"
+        },
+        {
+          "category": "trace",
+          "log_sha256": "b623146f4046586b8b98dccaa476e3e82cfbd8546edf6a1e4aeb4497a0883b71",
+          "time_receipt_sha256": "e583302dc96de253d848a536e2b839633df22ac91cdec42667034ee6ee48772b"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "9d05112936671bfb86798c2554434d7ae6d14f99e62591bc922dba410bc87183",
+          "time_receipt_sha256": "a2bb330fb6af52c0ff24691c0cb74469f4dd8c51f8ab7fc962a68660786256f3"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "e0c39925c777012c3b0fcfb73d32b54ab7bdf8ae967c4e75fdef3ab672c8648f",
+          "time_receipt_sha256": "7982311e93802c96fc0a2a0ef981f50e44c16c79cc38d287d420801b2d68f4f5"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "5a04b8980c2d7321cd97b5afd47d708881a1cea0e651b08bce140cea9f611b7f",
+          "time_receipt_sha256": "d099b878c7dc138174937808fe7aeb387fa567234731b940fad4950e307bbbec"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "f1a4311970e7914bacd4b958fd1832cf1a7f1b65ac48fba241fe4ac0073aa933",
+          "time_receipt_sha256": "aa192c405df532d8a828fbc960e87c0f79e9a3707b5245faea18b1c7dd20700a"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "3f1d255f5f2a8047886fea0b90f57dd05445a3255c52f40090502691949e0d65",
+          "time_receipt_sha256": "cebdceb4e8b2b724c9f44fcf990559dfaa922b9f3fab844d9e2fc0adb904f507"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "39bd65872a7e51e35aedb3c51391f6edcf1fc2cb260282ae609069295e4c8242",
+          "time_receipt_sha256": "f6f93879ed11cb0476ef487e4a0fc7313634fb26e9c6112a47f37bbb82da021b"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "bf628dce933eab095d940231196ea5cdf64c7658d2fcc837e739fed993a376f1",
+          "time_receipt_sha256": "2cc6049a83294a8c90f2ceec9c1c50a887b8ccae665e2980fc928fbd2cdcb5db"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "be53763d62657616f3732307dbaeb643f03e15b740062335565565572b171197",
+          "time_receipt_sha256": "0100464b4a71b8a5238109eec6becae3d65cead967001f716fe885431b4eb310"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "b7e0b7753ea1933c72224b4c006253c062ef2d22099cddb971a3cc50f0555323",
+          "time_receipt_sha256": "9daebe400e4d2d0d5d34c730ed25be3161404f4ed6c4ba3c050d85e984eee534"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "268c394f3a38931c2d314bf31a4a654f6cc1feca61acc28269587aecf1637e64",
+          "time_receipt_sha256": "b1ed805bdc0dc0e5d2b420dfca11512ded7fc2e4058f306b90ef5098c656c526"
+        },
+        {
+          "category": "stitch",
+          "log_sha256": "9c45d70d33a4697209d9367cca9d64858f6c08cb423905bdaa6fc8e00621353d",
+          "time_receipt_sha256": "d12eb44ae21c3bc681d53e6facf9dbc6778a85a1d79bcc48295b084ef6d811e8"
+        },
+        {
+          "category": "layout",
+          "log_sha256": "26164be101f3dddbd0c5ae3144eee16cc9d63e6a3aeba8d3bcb918e3ca86a575",
+          "time_receipt_sha256": "fa7a5cac0121352d4cc582aba8c005af4c27a470d21fbb4b4b92be0296836b53"
+        }
+      ]
+    }
+  ],
+  "source_and_binaries": {
+    "prepared_base_manifest_sha256": "6c2b5b84f29204df24972a7cdb1620de071c7b942dca029a695ccaad84dd1d59",
+    "stock_and_early_workflow_sha256": "674e1a15bfe2e08c1869671c5b5d0aa42fc3d627a3aa443baa007b6037d02dbd",
+    "stock_and_early_workflow_identical_to_first_draft": true,
+    "base_fixture_ref_sha256": "e3ab624d7d4b42ca9e09b102dc5d6dd704b7441b7439113e6bc69df55ea7eb9e",
+    "historical_ledger_sha256": "68c49e0be3632d270773a4bb19599096f0bf1dc6f81d50f2798f0660b977e8ec",
+    "six_exact_executable_sha256": {
+      "early": "ecb39c78d962e764ccd48f83e98c5a7028f64aa4b92f20a7a321143d32e22881",
+      "late": "281d33d245d1cdc2d74c5bab82232be7f071c8cb2c90a079cd4882c6807900c6",
+      "layout": "e722d83b89894197a87086144d9dd6cdfe9d8f4409b91a8838677d8245aae531",
+      "runner": "62d6301215d23bc0634f911aa7487e38ead7f408e10c9649f88a7c868890e887",
+      "stitch": "9ca7417767f08ba484e03f51b43eb706c86bfaab5d1027cbae17c622e15e0670",
+      "stock": "15a421e446f4474869f785e7af7b707a3476584c7f265abc20315c4a12a32df3"
+    },
+    "test_wrapper_sha256": "bbcf8b03d40ca414f3e589e704d12d08c9a03eb6ba2fa00b89942707b8c8085a",
+    "test_verifier_sha256": "56d5f48994a454da443e6b8c8090ddb681d2fe49b76a00b48a9b9bd810070844"
+  },
+  "actual_private_receipt_sha256": {
+    "prepared_reference": "5af9d4456199862bce480d4a0816e516b8eb32a359567a6ef6ae07943e80f90a",
+    "smoke_summary": "eac3fd9e56a189fc732ad10c605a3b8fe44565f8d5a36e2f1c8ebb469af27981",
+    "independent_verified_smoke_summary": "1c3a3d7d042787b8db96b8300cf64afb7ac41e12bc6398ebae14bd04e280120b",
+    "private_lossless_payload": "b2e3102fbc327b17c025dff89148f04a56da4084aa05af809b502ba1dcd0900a"
+  },
+  "boundary": "One fixed panel and stock\u2192early pair verifies V2 wrapper usability; not an additional speed experiment or confidence estimate. Other two panels and reverse order not rerun. Original data, raw payload, timings, private paths and executable bytes not included. No new data acquisition, publication or external reproduction."
+}

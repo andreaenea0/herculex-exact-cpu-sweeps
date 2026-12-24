@@ -1,0 +1,110 @@
+--- a/unroll/sweep_dispatch.py
++++ b/unroll/sweep_dispatch.py
+@@ -85,6 +85,21 @@
+         not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*', suffix) or
+         under(out,runs) or under(runs,out) or under(out,slabs) or under(slabs,out)):
+         raise ValueError('new-out must be a fresh WORK-sweep-TAG sibling, separate from stock runs and slabs')
++    # Validate the ENTIRE supplied roster and resolve contained ordinary slab files
++    # before reading JSON or hashing anything. Never hash a raw caller-derived path,
++    # even temporarily in the experimental fixture branch.
++    if not a.names or any(not isinstance(n,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*',n) for n in a.names):
++        raise ValueError('invalid unit name')
++    if len(a.names)!=len(set(a.names)):
++        raise ValueError('duplicate unit')
++    slab_paths={}
++    for name in a.names:
++        slab=(slabs/(name+'.npy')).resolve(strict=True)
++        if not under(slab,slabs) or not slab.is_file():
++            raise ValueError('slab must be a regular file within the authorized slabs directory')
++        slab_paths[name]=slab
++    if not (8<=a.tile_z<=512 and 8<=a.tile_yx<=1024 and a.timeout>0):
++        raise ValueError('bad tile or timeout')
+     protected=[input_file(work/n) for n in ('scan.json','units_plan.json','axis.json')]
+     fixture=None
+     if a.experimental_fixture_receipt is None:
+@@ -93,6 +108,33 @@
+         if not a.experimental_fixture_receipt.is_absolute() or os.path.lexists(work/'papyrus_mask_L4.npz'):
+             raise ValueError('explicit mask-free fixture requires an absolute receipt and no planner mask')
+         fixture=input_file(a.experimental_fixture_receipt)
++    if any(not under(p,work) for p in protected):
++        raise ValueError('stock planning inputs must be local within work')
++    # Only stock planning metadata must be read here to establish membership and
++    # size for every supplied unit. No fixture receipt or file hash is read until
++    # the complete roster has passed these checks.
++    cfg=read(protected[0])
++    if cfg.get('scroll')!=r.scroll or cfg.get('scan')!=r.scan:
++        raise ValueError('existing work scan.json does not match pipeline SCROLL SCAN')
++    if not isinstance(cfg.get('m7_url'),str) or not cfg['m7_url']:
++        raise ValueError('existing work has no published M7 source')
++    units=read(protected[1])
++    by={u['name']:u for u in units}
++    if len(by)!=len(units):
++        raise ValueError('duplicate unit')
++    for name in a.names:
++        if name not in by:
++            raise ValueError('unknown planned unit: '+name)
++        u=by[name]
++        dims=[(u[k+'0'],u[k+'1']) for k in 'zyx']
++        if any(type(lo) is not int or type(hi) is not int or lo<0 or lo>=hi for lo,hi in dims):
++            raise ValueError('invalid planned native box')
++        size=1
++        for lo,hi in dims:
++            size*=hi-lo
++        if size>32*1024**2:
++            raise ValueError('local sidecar cap: planned uint8 unit exceeds 32 MiB; no automatic split or fetch')
++    if fixture is not None:
+         f=read(fixture)
+         if (f.get('scope')!='experimental_unmasked_frozen_local_fixture' or f.get('min_nodes')!=48 or
+             f.get('selected')!=a.names or f.get('scan_sha256')!=sha(protected[0]) or
+@@ -103,37 +145,12 @@
+             set(f.get('native_sha256',{}))!=set(a.names) or
+             any(not re.fullmatch(r'[0-9a-f]{64}',v) for v in f['native_sha256'].values())):
+             raise ValueError('experimental fixture receipt does not match local plan/binary/roster')
+-        if any(f['slab_sha256'][name]!=sha(input_file(slabs/(name+'.npy'))) for name in a.names):
++        # The source/native SHA relationship is supplied by the caller; this
++        # dispatcher checks their format, not a CT/M7 decode. Only the contained
++        # local NPY file digest is authenticated here.
++        if any(f['slab_sha256'][name]!=sha(slab_paths[name]) for name in a.names):
+             raise ValueError('experimental fixture receipt does not match local slabs')
+-    if any(not under(p,work) for p in protected):
+-        raise ValueError('stock planning inputs must be local within work')
+-    cfg=read(protected[0])
+-    if cfg.get('scroll')!=r.scroll or cfg.get('scan')!=r.scan:
+-        raise ValueError('existing work scan.json does not match pipeline SCROLL SCAN')
+-    if not isinstance(cfg.get('m7_url'),str) or not cfg['m7_url']:
+-        raise ValueError('existing work has no published M7 source')
+-    units=read(protected[1])
+-    by={u['name']:u for u in units}
+-    if len(by)!=len(units) or len(a.names)!=len(set(a.names)):
+-        raise ValueError('duplicate unit')
+-    if not (8<=a.tile_z<=512 and 8<=a.tile_yx<=1024 and a.timeout>0):
+-        raise ValueError('bad tile or timeout')
+-    for name in a.names:
+-        if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*',name) or name not in by:
+-            raise ValueError('unknown planned unit: '+name)
+-        u=by[name]
+-        dims=[(u[k+'0'],u[k+'1']) for k in 'zyx']
+-        if any(type(lo) is not int or type(hi) is not int or lo<0 or lo>=hi for lo,hi in dims):
+-            raise ValueError('invalid planned native box')
+-        size=1
+-        for lo,hi in dims:
+-            size*=hi-lo
+-        if size>32*1024**2:
+-            raise ValueError('local sidecar cap: planned uint8 unit exceeds 32 MiB; no automatic split or fetch')
+-        slab=input_file(slabs/(name+'.npy'))
+-        if not under(slab,slabs):
+-            raise ValueError('slab escapes authorized slabs directory')
+-        protected.append(slab)
++    protected += list(slab_paths.values())
+     protected += [early,plan,sidecar]
+     if fixture is not None:protected.append(fixture)
+     return work,runs,slabs,early,plan,out,sidecar,protected,fixture
+@@ -180,7 +197,7 @@
+         if fixture is not None:
+             proof.update(scope='experimental unmasked frozen fixture dispatch; not stock planner, cache, or full scroll',
+                          experimental_fixture_sha256=sha(fixture),trace_min_nodes=48,planner_mask_present=False,
+-                         limitations='unmasked archived local fixture; source and exact local slab hashes retained; no planner mask created, no automatic stitch/layout')
++                         limitations='unmasked archived local fixture; exact local slab file SHA checked, caller-supplied source/native digest relationship not independently authenticated here; no planner mask created, no automatic stitch/layout')
+         with (out/'PIPELINE_SWEEP_COMPLETE.json').open('x') as f:
+             json.dump(proof,f,indent=2);f.write('\n')
+         print('Local sweep complete; no stock unit/cache writes. Both completion markers required.')

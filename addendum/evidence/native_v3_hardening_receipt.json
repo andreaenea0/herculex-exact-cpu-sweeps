@@ -1,0 +1,21 @@
+{
+  "scope": "Private source-only V3 hardened dispatcher; synthetic CLI preflight refusal and validate-only controls; no real fixture, model, timing or network rerun",
+  "v2_archive_sha256": "4847ad994785c60dd613f80a49df9d6e2a1440679f3de367ba4558a53b4df748",
+  "v2_dispatcher_sha256": "13b95750cfee268950b9f7e73a4b2200b8e4ebcc18a386951107aa0ac5a39820",
+  "v3_dispatcher_sha256": "49da2c8588a706ae2f9294c2c7602858acc29611478dbfee578d149211e3398c",
+  "patch_sha256": "e245bb11a2ce48dc8162ca6226ec82393034deb7305b62fce5f51cf12997e18c",
+  "historical_v2_fixture_receipt_sha256": "d70bdd7c780a04a84726a077e03f4d9cb53331efe62c64bf39f1c278ca878ab6",
+  "historical_v2_default_route_receipt_sha256": "40fa2b2bcd3948be086f9943b0beaa9f7e567463358dd249100456bd1f604d89",
+  "test_sha256": "91186e7be633b1fd57534e4683e737746a6f037b2f6cba5d571cdd7a79a64820",
+  "receipt_sha256": "7904631017f3cac90e1045c6e9811cbefb9d54a59bbd0dba11a7052d073ffac9",
+  "first_test_attempt": "Test-only tuple index typo on the first valid validate-only control (output is tuple item 5, not 4); implementation unchanged after first attempt; corrected test and reran all cases on fresh directory.",
+  "checks": {
+    "case_count": 34,
+    "negative_cases": 32,
+    "valid_preflight_controls": 2,
+    "no_outside_content_read": true,
+    "no_child_or_output": true,
+    "all_pass": true
+  },
+  "limitations": "No V3 scientific execution. Historical V2 actual proof and syntax/default regression receipts retained unchanged; they are not V3 scientific evidence. Source/native SHA digests are caller attestations; only local NPY file digests are verified by dispatcher."
+}

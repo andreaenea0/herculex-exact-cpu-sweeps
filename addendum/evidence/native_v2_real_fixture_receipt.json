@@ -1,0 +1,171 @@
+{
+  "scope": "Actual one previously frozen real PH125 local M7 panel through exact run.sh + unwrap.sh + patched native trace --sweep experimental fixture route. Native path lookup only stubbed; actual sidecar and exact early binary, no planner mask or stock run, no timings.",
+  "fixed_source_receipt": {
+    "scope": "experimental_unmasked_frozen_local_fixture",
+    "panel_tag": "125_z8736_w080",
+    "min_nodes": 48,
+    "selected": [
+      "unit_z09216_09344",
+      "unit_z09280_09408"
+    ],
+    "scan_sha256": "d019ac5e91862b18b6746043501bb13f0a62f1bd1984caeaa7ec94e6238c1b77",
+    "units_plan_sha256": "74176f3379d03404325beaab0ef54c30522712ddb8c34e739075d2d46690ccad",
+    "axis_sha256": "d8ef56d04a08c7094a4681ea90ee24f6b262a2fe6e72fd6f8259598fe33a40c7",
+    "sweep_plan_sha256": "a9f24358851451af40e8107fc10be063febd1753477eac650d342b3d0f063846",
+    "early_sha256": "ecb39c78d962e764ccd48f83e98c5a7028f64aa4b92f20a7a321143d32e22881",
+    "source_block_sha256": "b8a27d4265bb974ad1c013edd1ffc69671512596c85d8347c046ed15906da5bc",
+    "source_block_bytes": 662657,
+    "native_sha256": {
+      "unit_z09216_09344": "b5ff54ab71b7036e92e19e54591c2335bc80e9bb3e3ff7a4e6fef69d72166de2",
+      "unit_z09280_09408": "0a42e25f0a05da8a531090f78a71a64bcb07b9e4231e5124aa3f58d8bff693f9"
+    },
+    "slab_sha256": {
+      "unit_z09216_09344": "6974f5e86792cc673f17ecaef02b374b839e2652f4aae55a7ab213a4d2de3e5c",
+      "unit_z09280_09408": "9ecc2473cd6d9aa7f918bcf4cee516d0aedd0ee3d272ace2133662f662b28625"
+    },
+    "limitations": "No official planner mask. Archived local slabs independently decode exactly from frozen M7 source. Not a complete stock planned or masked unit workflow."
+  },
+  "variant_comparisons": [
+    {
+      "variant": "000-000",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 22,
+      "historic_graph_sha256": "e973f9296a1c662b9df17c8f0f33fc5ee3777e002cb4c9a6dadebfcb2f61ec92",
+      "historic_logical_record_sha256": "844fcef3dcdd00faba809276c71c3c62ae5273ac3227b8fbff2013d2a9517071",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "000-000",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 21,
+      "historic_graph_sha256": "823d89e177e517d1f459ee2c8426e844efe4bd288844710d3837f303eb090f42",
+      "historic_logical_record_sha256": "29cf80c29e6fc7ff2c314de7f5390783d3cd783e345bce00bee6189d6907b520",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "000-001",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 21,
+      "historic_graph_sha256": "d933e5e943803a2eceffb68f4fa725f3e758da3d2277ea37842b4eb8341e848b",
+      "historic_logical_record_sha256": "e6fcd9c4e14aced6a6bc13f01bf5279a0dcbcdd23563784ee865738809bc4975",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "000-001",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 21,
+      "historic_graph_sha256": "3a74dfae3729632b890fe1edfc0702f275ef712930c66cd07f7e7fc008fba3e2",
+      "historic_logical_record_sha256": "7bc68a73801d04e257bdfd6e7e4163a9d70453f60294663abe6b25dc2adeabc2",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "001-000",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 17,
+      "historic_graph_sha256": "94e6d249f0ab4b3edb3a4679710a4aa05ce91d4f4d0b813a81bf1bc13e728d38",
+      "historic_logical_record_sha256": "7d40771f353cb0518d5772587128c7eac54df5b6a089c1834534a49957800fc8",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "001-000",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 22,
+      "historic_graph_sha256": "1c668ba6da608a149bb32221b765bdfb81f895342764ee2c067a44ee3366adc6",
+      "historic_logical_record_sha256": "51300633598f435840ee88815de2983919b93ddb44825e9a17d6582f2dc71b3d",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "001-001",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 17,
+      "historic_graph_sha256": "61fcd75e85392d8423f86497be39622adb1b69b5516fa8e5b36020e1e8236b9e",
+      "historic_logical_record_sha256": "2896bee570eb6f7b526e9f1bbbba5aa7c3d656b302f0eea47b7a6d12e3cc56f4",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "001-001",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 22,
+      "historic_graph_sha256": "6fb715c68cf0d5ec7208c8a54b9d484e1a2c34315d2d40ae5e766236641636f9",
+      "historic_logical_record_sha256": "0888002841422cff427e82a08d63f45b8b6ebec1166108c48639fb9074e9be20",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "002-000",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 20,
+      "historic_graph_sha256": "7b6025e7d86488c36ff38f1749928c4b2aeed96d248740cd95a16e5c45815e56",
+      "historic_logical_record_sha256": "011b51983887b6019e3d860c8da0226198052d6a1ef2589dbcbc91b71bd1e5be",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "002-000",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 23,
+      "historic_graph_sha256": "fa77838d77c10c95c7ea43b8af4518eb44fc3c5961781cec0c53bfcfde707681",
+      "historic_logical_record_sha256": "d69f8cece2cb1829f957f1583e053e14cdfab8436d84594afc1997c646af4918",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "002-001",
+      "unit": "unit_z09216_09344",
+      "n": 5656,
+      "k": 20,
+      "historic_graph_sha256": "a1fb3793b1b4847a00bbf7a1af42209804d5bd4d17772cd35d2097fa92fb9ff7",
+      "historic_logical_record_sha256": "b35efaed59359cae1c96911379225c600034ee07ab281de31723141b1baa2584",
+      "exact_graph_and_record": true
+    },
+    {
+      "variant": "002-001",
+      "unit": "unit_z09280_09408",
+      "n": 5633,
+      "k": 22,
+      "historic_graph_sha256": "5d2afb64a2924519497bac4afc04637de10b5d642de4048a2a9adb68a88a88e1",
+      "historic_logical_record_sha256": "eb06536b528b1c17bfb1f91f6b48c4406fa33ad2e432d395aaf93c9ee2aa37b3",
+      "exact_graph_and_record": true
+    }
+  ],
+  "exact_graphs": 12,
+  "exact_logical_records": 12,
+  "sidecar_trace_invocations": 2,
+  "stock_synthetic_isolation_sentinels_unchanged": true,
+  "stock_runtime_binary_sha256_unchanged": "15a421e446f4474869f785e7af7b707a3476584c7f265abc20315c4a12a32df3",
+  "archived_local_slabs_unchanged": true,
+  "planner_mask_absent_before_after": true,
+  "normal_maskless_rejected_before_output": true,
+  "wrong_fixture_hash_rejected_before_output": true,
+  "path_resolver_stub_only_calls": [
+    "library",
+    "outputs",
+    "library",
+    "outputs",
+    "library",
+    "outputs"
+  ],
+  "actual_manifest_sha256": "50dd9b7d58d97d267ac2b9ec413f6e10f9d4a973b8c12f481793585fa9824af1",
+  "actual_sidecar_complete_sha256": "f5f4fb7803f5697b5ffa0edbbb1192797e35cc24f934a04c02e0d38a9b05b46a",
+  "actual_log_sha256": "da11a0fb38f27cd7c2b5d586cb212e766dbc25b6e83f217432be74f9cc27b070",
+  "negative_log_sha256": {
+    "normal_maskless": "fee9b0b3a5a1106d83f95112d7c38af42419dafe0ddbfe48b930083cce508519",
+    "wrong_fixture_hash": "2b3444d17b201b1e6997610aa66404944dda50b895fd0469f447c30a47a1bfde"
+  },
+  "source_sha256": {
+    "exact_upstream_run_sh": "d6dc2c2ba6492d1c9a215023c41592a7b24ae0b199fb77567bc1dd0dc1abb3db",
+    "exact_upstream_unwrap_sh": "c474268ec11636deec742398236a0922ca36f84b8661a4670c556ed068f20ca3",
+    "patched_pipeline_sh": "e5ff1f18daf3ad9cace675a63a92947a72169996ca8494056f014a5b09974e55",
+    "actual_dispatch": "13b95750cfee268950b9f7e73a4b2200b8e4ebcc18a386951107aa0ac5a39820",
+    "actual_sidecar": "19577bf2f632a463087cfbb96802fe5694931b33a0b458107dfc57c4002c7302",
+    "historical_ledger": "68c49e0be3632d270773a4bb19599096f0bf1dc6f81d50f2798f0660b977e8ec"
+  },
+  "limitations": "Private archived fixture validation only. No official mask, production-scale unit, whole stock run, new timing experiment, external adoption, or data acquisition. Stock sentinels deliberately synthetic, not fabricated scientific stock results."
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "Actual bounded partial-plane support for fixed public PHerc0125 local M7 fixture only, not a whole mask or general native planner workflow. Historical private proof summarized; no acquisition or experiment during consolidation.",
+  "source": {
+    "upstream_commit": "c1fe85f73371fb6f9c4eab254bbe1e91dc6d7f5b",
+    "upstream_stock_stitch_source_sha256": "c17513f7d5a2e599a544e6981f6fa03190cea37ac65e356d5a2e696a06c8bdd3",
+    "observed_stock_cpu_binary_sha256": "0d291d5d99d70a717573067a4558f747c63a622110fdf7f610716cc2c01d7a49",
+    "mask_L4_shape": [
+      1303,
+      525,
+      525
+    ],
+    "supported_z_half_open": [
+      576,
+      588
+    ],
+    "global_expected_chunks": 275,
+    "global_present_chunks_listed": 98,
+    "global_absent_chunks_listed": 177,
+    "global_declared_fill_fraction_lower_bound": 0.46127139080753815,
+    "global_foreground_branch": "vol>0 (zero_frac>=.10 proved from declared fill)",
+    "actual_present_chunk_count": 8,
+    "actual_present_chunk_bytes": 16777216,
+    "source_XY_cells_each_supported_plane": 131072,
+    "declared_fill_XY_cells_each_supported_plane": 144553,
+    "acquisition_failure_and_exact_recovery": "HTTP 503 service unavailable; six verified chunks retained, exactly two missing same keys retried once",
+    "exact_partial_mask_cells": 729018,
+    "exact_partial_mask_sha256": "6627ece745bdedc8f44d10a12e230947d71b5dfa556b0f126b60363517e11a50",
+    "pinned_plan_partial_equality": true,
+    "local_zero_fraction": 0.7833218442932729
+  },
+  "access_preflight": {
+    "graph_count": 24,
+    "potential_mask_queries": 135468,
+    "active_piece_queries": 124710,
+    "active_outside_known_mask": 0,
+    "unsupported_queries": 0,
+    "two_native_slab_nonzero_counts": [
+      1181272,
+      1109260
+    ],
+    "masked_bytes_already_equal": true,
+    "carrier_boundary": "Temporary global-shape ABI carrier authentic only on supported 12 XY planes; unsupported bytes sentinel 0xa5 never semantically accessed after preflight under exact pinned code. Not a real full mask; not shipped or a suggested input to helper."
+  },
+  "stitch": {
+    "actual_invocations": 12,
+    "branches": 6,
+    "paired_logical_files": 335,
+    "emitted_x_tif_per_arm": 47,
+    "branch_counts": [
+      {
+        "variant": "000-000",
+        "paired_logical_files": 57,
+        "emitted_x_tif_per_arm": 8
+      },
+      {
+        "variant": "000-001",
+        "paired_logical_files": 43,
+        "emitted_x_tif_per_arm": 6
+      },
+      {
+        "variant": "001-000",
+        "paired_logical_files": 64,
+        "emitted_x_tif_per_arm": 9
+      },
+      {
+        "variant": "001-001",
+        "paired_logical_files": 64,
+        "emitted_x_tif_per_arm": 9
+      },
+      {
+        "variant": "002-000",
+        "paired_logical_files": 50,
+        "emitted_x_tif_per_arm": 7
+      },
+      {
+        "variant": "002-001",
+        "paired_logical_files": 57,
+        "emitted_x_tif_per_arm": 8
+      }
+    ]
+  },
+  "original_receipt_sha256": {
+    "ACTUAL_CT_ACQUIRED.json": "60ed73367bc8e12d1f5e2e66b77a1dfbdc01eed6eb46d4eaccbd7c6a1fcd4188",
+    "PRE_EXECUTION_ACCESS_PROOF.json": "0061c2e090b8ac2697ad66e3d4540e7f2f9e6c12a6e20d75111ffb4a9491aedb",
+    "ACTUAL_STITCH_COMPLETE.json": "beca66fa2f5c3a5813358dd133638d6aa42e999f0357a5282864329356c24b1b",
+    "MASK_PINNED_RECOMPUTE.json": "d6c762a7fb406e862242dd1a60f7d2991f2f6dbe1ed65be8c25460bff93ce340"
+  },
+  "not_proven": "This partial-plane proof alone does not establish a whole real mask, bounded normal default200 route, arbitrary units, timing improvement, anatomy, text, external adoption or prize outcome. Later distinct full-mask/default200 proof is in full_normal_exact_receipt.json and has its own narrower local bounds."
+}
